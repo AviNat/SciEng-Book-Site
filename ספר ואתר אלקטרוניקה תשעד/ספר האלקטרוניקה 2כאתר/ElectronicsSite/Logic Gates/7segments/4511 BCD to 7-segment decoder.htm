@@ -1,0 +1,392 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0036)http://www.doctronics.co.uk/4511.htm -->
+<HTML><HEAD><TITLE>4511 BCD to 7-segment decoder</TITLE>
+<META http-equiv=Content-Type content="text/html; charset=iso-8859-1">
+<META content="MSHTML 6.00.2900.2995" name=GENERATOR></HEAD>
+<BODY background="4511 BCD to 7-segment decoder_files/blutextb.gif">
+<P 
+style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px"><A 
+name=top></A><FONT face=Sydney>.</FONT></P>
+<TABLE cellSpacing=0 cellPadding=2 width="100%" border=0>
+  <TBODY>
+  <TR>
+    <TD vAlign=bottom><FONT 
+      face=Sydney><BIG><BIG><BIG><BIG><BIG>4511</BIG></BIG></BIG></BIG></BIG></FONT></TD>
+    <TD vAlign=bottom>
+      <P align=center><FONT face=Sydney><BIG><BIG><BIG>BCD to 7-segment 
+      decoder</BIG></BIG></BIG></FONT></P></TD>
+    <TD vAlign=bottom>
+      <P align=right><IMG height=102 
+      src="4511 BCD to 7-segment decoder_files/bst_16.gif" 
+  width=132></P></TD></TR></TBODY></TABLE>
+<TABLE cellSpacing=0 cellPadding=6 width="100%" border=0>
+  <TBODY>
+  <TR>
+    <TD bgColor=#ffff00><FONT face=Sydney>Technology: CMOS</FONT></TD>
+    <TD bgColor=#ffff00><FONT face=Sydney>Power supply: 3-15&nbsp;V</FONT></TD>
+    <TD bgColor=#ffff00>
+      <P align=right><FONT face=Sydney>16-pin DIL</FONT></P></TD></TR></TBODY></TABLE>
+<HR>
+
+<H3><FONT face=Sydney><A 
+name=navigation></A><SMALL><SMALL>.</SMALL></SMALL><BR>Navigation</FONT></H3>
+<TABLE cellPadding=6 width="80%" border=0>
+  <TBODY>
+  <TR>
+    <TD width="40%"><A href="http://www.doctronics.co.uk/4511.htm#pins"><IMG 
+      height=12 src="4511 BCD to 7-segment decoder_files/g_red_an.gif" width=12 
+      border=0></A> <A href="http://www.doctronics.co.uk/4511.htm#pins"><EM>Pin 
+      connections</EM></A></TD>
+    <TD width="40%"><A 
+      href="http://www.doctronics.co.uk/4511.htm#other inputs"><IMG height=12 
+      src="4511 BCD to 7-segment decoder_files/g_red_an.gif" width=12 
+      border=0></A> <A 
+      href="http://www.doctronics.co.uk/4511.htm#other inputs"><EM>Other 
+      inputs</EM></A></TD></TR>
+  <TR>
+    <TD><A href="http://www.doctronics.co.uk/4511.htm#truth table"><IMG 
+      height=12 src="4511 BCD to 7-segment decoder_files/g_red_an.gif" width=12 
+      border=0></A> <A 
+      href="http://www.doctronics.co.uk/4511.htm#truth table"><EM>Truth 
+      table</EM></A></TD>
+    <TD></TD></TR>
+  <TR>
+    <TD><A href="http://www.doctronics.co.uk/4511.htm#operation"><IMG 
+      height=12 src="4511 BCD to 7-segment decoder_files/g_red_an.gif" width=12 
+      border=0></A> <A 
+      href="http://www.doctronics.co.uk/4511.htm#operation"><EM>Basic 
+      operation</EM></A></TD>
+    <TD><A href="http://www.doctronics.co.uk/4511.htm#links"><IMG height=12 
+      src="4511 BCD to 7-segment decoder_files/g_red_an.gif" width=12 
+      border=0></A> <EM><A 
+      href="http://www.doctronics.co.uk/4511.htm#links">LINKS . . 
+  .</A></EM></TD></TR></TBODY></TABLE>
+<P><A href="http://www.doctronics.co.uk/design.htm"><IMG height=30 alt=contents 
+src="4511 BCD to 7-segment decoder_files/contents.gif" width=30 align=baseline 
+border=0></A> Back to <FONT face=Sydney><A 
+href="http://www.doctronics.co.uk/design.htm">Design Electronics</A>&nbsp;&nbsp; 
+</FONT><A href="http://www.doctronics.co.uk/beastie_zone.htm"><IMG height=64 
+alt="beastie zone" src="4511 BCD to 7-segment decoder_files/bz_02.gif" width=64 
+align=middle border=0></A> Back to <A 
+href="http://www.doctronics.co.uk/beastie_zone.htm#CMOS"><FONT 
+face=Sydney>Beastie Zone</FONT></A></P>
+<HR>
+
+<H3><A name=pins></A><FONT face=Sydney><SMALL>.</SMALL><BR>Pin 
+connections</FONT></H3>
+<P><IMG height=249 src="4511 BCD to 7-segment decoder_files/4511_pins.gif" 
+width=476 border=0></P>
+<P><A href="http://www.doctronics.co.uk/4511.htm#navigation"><IMG height=30 
+src="4511 BCD to 7-segment decoder_files/Up.gif" width=30 border=0></A> Up</P>
+<HR>
+
+<H3><A name="truth table"></A><FONT face=Sydney><SMALL>.</SMALL><BR>Truth 
+table</FONT></H3>
+<P>The function of a BCD to 7-segment decoder is to convert the logic states at 
+the outputs of a BCD counter such as the <A 
+href="http://www.doctronics.co.uk/4510.htm"><EM>4510</EM></A> into a form which 
+will drive a 7-segment display. The display shows the decimal numbers 0-9 and is 
+easily understood.</P>
+<P>The individual segments making up a 7-segment display are identified by 
+letters as follows:</P>
+<P><IMG height=182 alt="7-segment display identifying letters" 
+src="4511 BCD to 7-segment decoder_files/4511_02.gif" width=220></P>
+<P>There are two important types of 7-segment LED display. In a <STRONG>common 
+cathode</STRONG> display, the cathodes of all the LEDs are joined together and 
+the individual segments are illuminated by HIGH voltages. In a <STRONG>common 
+anode</STRONG> display, the anodes of all the LEDs are joined together and the 
+individual segments are illuminated by connecting to a LOW voltage.</P>
+<P>The 4511 is designed to drive a common cathode display and won't work with a 
+common anode display. You need to check that you are using the right kind of 
+display before you start building.</P>
+<P>When the 4511 is set up correctly, the outputs follow this truth table:</P>
+<DIV align=left>
+<TABLE cellPadding=4 width=650 border=1>
+  <TBODY>
+  <TR>
+    <TD width=200 bgColor=#008080 colSpan=4><I>
+      <P align=center>BCD inputs</I></P></TD>
+    <TD align=middle width=350 bgColor=#008080 colSpan=7><I>segment 
+    outputs</I></TD>
+    <TD width=100 bgColor=#008080 rowSpan=2><I>
+      <P align=center>display</I></P></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffff00>
+      <P align=center><I>D</I></P></TD>
+    <TD width=50 bgColor=#ffff00>
+      <P align=center><I>C</I></P></TD>
+    <TD width=50 bgColor=#ffff00>
+      <P align=center><I>B</I></P></TD>
+    <TD width=50 bgColor=#ffff00>
+      <P align=center><I>A</I></P></TD>
+    <TD align=middle width=50 bgColor=#00ffff><I>a</I></TD>
+    <TD align=middle width=50 bgColor=#00ffff><I>b</I></TD>
+    <TD align=middle width=50 bgColor=#00ffff><I>c</I></TD>
+    <TD align=middle width=50 bgColor=#00ffff><I>d</I></TD>
+    <TD align=middle width=50 bgColor=#00ffff><I>e</I></TD>
+    <TD align=middle width=50 bgColor=#00ffff><I>f</I></TD>
+    <TD align=middle width=50 bgColor=#00ffff><I>g</I></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_0.gif (190 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_0.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_1.gif (152 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_1.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_2.gif (164 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_2.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_3.gif (165 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_3.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_4.gif (181 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_4.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_5.gif (169 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_5.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_6.gif (177 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_6.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_7.gif (160 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_7.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_8.gif (190 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_8.gif" width=25></TD></TR>
+  <TR>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>0</P></TD>
+    <TD width=50 bgColor=#ffffdb>
+      <P align=center>1</P></TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>0</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=50 bgColor=#d9ffff>1</TD>
+    <TD align=middle width=100 bgColor=#ffffff><IMG height=38 
+      alt="7_9.gif (181 bytes)" 
+      src="4511 BCD to 7-segment decoder_files/7_9.gif" 
+width=25></TD></TR></TBODY></TABLE></DIV>
+<P>There is a question about whether the 6's and 9's should have tails. The 4511 
+produces a display without tails. If other binary values, greater than 
+1&nbsp;0&nbsp;0&nbsp;1 are connected to the inputs of the 4511, the outputs are 
+all 0's and the display is blank.</P>
+<P><A href="http://www.doctronics.co.uk/4511.htm#navigation"><IMG height=30 
+src="4511 BCD to 7-segment decoder_files/Up.gif" width=30 border=0></A> Up</P>
+<HR>
+
+<H3><A name=operation></A><FONT face=Sydney><SMALL>.</SMALL><BR>Basic 
+operation</FONT></H3>
+<P>In normal operation, the lamp test and ripple blanking inputs are connected 
+HIGH, and the enable (store) input is connected LOW. The circuit diagram shows 
+the 4511 and a 7-segment common cathode display connected to the outputs of a <A 
+href="http://www.doctronics.co.uk/4510.htm"><EM>4510</EM></A> BCD counter:</P>
+<P><IMG height=748 alt="4510/4511 test circuit" 
+src="4511 BCD to 7-segment decoder_files/4511_04.gif" width=1009></P>
+<P>To build this circuit follow the prototype board layout from the <A 
+href="http://www.doctronics.co.uk/4510.htm#test circuit"><EM>4510</EM></A> 
+Beastie Zone web page and then add the 4511 with connections to a third 
+prototype board, as shown below:</P>
+<P><IMG height=816 alt="4510/4511 test circuit on prototype board" 
+src="4511 BCD to 7-segment decoder_files/4511_01.gif" width=624></P>
+<P>This is a complex prototype layout. The best way to get it to work is to 
+build it up in stages, checking that each subsystem works before going on to the 
+next.</P>
+<P>Don't forget - <IMG height=80 
+src="4511 BCD to 7-segment decoder_files/bnps.gif" width=165 align=middle> - 
+Connect pin 16 of the 4510 and 4511 to +9&nbsp;V and pin 8 to 0&nbsp;V.</P>
+<P><A href="http://www.doctronics.co.uk/4511.htm#navigation"><IMG height=30 
+src="4511 BCD to 7-segment decoder_files/Up.gif" width=30 border=0></A> Up</P>
+<HR>
+
+<H3><A name="other inputs"></A><FONT face=Sydney><SMALL>.</SMALL><BR>Other 
+inputs</FONT></H3>
+<P>When the <STRONG>lamp test</STRONG> input, pin 3, is made LOW, all the 
+segment outputs go HIGH regardless of all other input conditions.</P>
+<P>With lamp test HIGH, if the <STRONG>ripple blanking</STRONG> input, pin 4, is 
+made LOW, all the segment outputs are forced LOW. This input can be used to 
+blank leading zeros in a multi-digit display.</P>
+<P>The <STRONG>enable</STRONG> input controls the action of a 4-bit latch inside 
+the 4511. With enable LOW, the outputs of the latch follow the logic states of 
+the BCD inputs and the 7-segment outputs change accordingly. If enable is made 
+HIGH, the logic states present on the BCD inputs are stored. The 7-segment 
+outputs remain unchanged until enable is made LOW once more. This action allows 
+the display to be updated at intervals.</P>
+<P>When you need these inputs, you can work out how to use them by investigating 
+the behaviour of the 4511 in a prototype circuit.</P>
+<P><A href="http://www.doctronics.co.uk/4511.htm#navigation"><IMG height=30 
+src="4511 BCD to 7-segment decoder_files/Up.gif" width=30 border=0></A> Up</P>
+<HR>
+
+<H3><A name=links></A><FONT face=Sydney><SMALL>.</SMALL><BR>Links</FONT></H3>
+<P><A href="http://www.doctronics.co.uk/pdf_files/4511.pdf"><IMG height=32 
+alt="click to open" src="4511 BCD to 7-segment decoder_files/pdficon.gif" 
+width=29 border=0></A> 4511 datasheet from <A 
+href="http://www.philipslogic.com/datasheets/"><IMG height=24 alt=Philips 
+src="4511 BCD to 7-segment decoder_files/philips1.gif" width=184 align=absBottom 
+border=0></A></P>
+<P>Cross references in the Beastie Zone: <EM>4510</EM> BCD counter, 
+<EM>4518</EM> dual BCD counter.</P>
+<P>Cross references in <FONT face=Sydney>Design Electronics</FONT>:</P>
+<P>External links:</P>
+<HR>
+
+<P><A href="http://www.doctronics.co.uk/design.htm"><IMG height=30 alt=contents 
+src="4511 BCD to 7-segment decoder_files/contents.gif" width=30 align=baseline 
+border=0></A> Back to <FONT face=Sydney><A 
+href="http://www.doctronics.co.uk/design.htm">Design Electronics</A>&nbsp;&nbsp; 
+</FONT><A href="http://www.doctronics.co.uk/beastie_zone.htm"><IMG height=64 
+alt="beastie zone" src="4511 BCD to 7-segment decoder_files/bz_02.gif" width=64 
+align=middle border=0></A> Back to <A 
+href="http://www.doctronics.co.uk/beastie_zone.htm#CMOS"><FONT 
+face=Sydney>Beastie Zone</FONT></A></P></BODY></HTML>

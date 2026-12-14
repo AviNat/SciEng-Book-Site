@@ -1,0 +1,30 @@
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\bin\Debug\Reading analog input.exe.config
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\bin\Debug\Reading analog input.exe
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\bin\Debug\Reading analog input.pdb
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.csprojAssemblyReference.cache
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading_analog_input.Form1.resources
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading_analog_input.Properties.Resources.resources
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.csproj.GenerateResource.cache
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.csproj.CoreCompileInputs.cache
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.exe
+C:\Arduino\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.pdb
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\bin\Debug\Reading analog input.exe.config
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\bin\Debug\Reading analog input.exe
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\bin\Debug\Reading analog input.pdb
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.csprojAssemblyReference.cache
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading_analog_input.Form1.resources
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading_analog_input.Properties.Resources.resources
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.csproj.GenerateResource.cache
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.csproj.CoreCompileInputs.cache
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.exe
+C:\Arduino\Programs\programs in c sharp\Reading analog input\Reading analog input\obj\Debug\Reading analog input.pdb
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\bin\Debug\Reading analog input.exe.config
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\bin\Debug\Reading analog input.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\bin\Debug\Reading analog input.pdb
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\obj\Debug\Reading analog input.csprojAssemblyReference.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\obj\Debug\Reading_analog_input.frmTargil9.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\obj\Debug\Reading_analog_input.Properties.Resources.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\obj\Debug\Reading analog input.csproj.GenerateResource.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\obj\Debug\Reading analog input.csproj.CoreCompileInputs.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\obj\Debug\Reading analog input.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil9\Reading analog input\obj\Debug\Reading analog input.pdb

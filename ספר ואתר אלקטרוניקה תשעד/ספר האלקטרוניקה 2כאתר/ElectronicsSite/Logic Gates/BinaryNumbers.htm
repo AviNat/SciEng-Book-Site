@@ -1,0 +1,1419 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1255">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 14">
+<meta name=Originator content="Microsoft Word 14">
+<link rel=File-List href="BinaryNumbers_filelist.xml">
+<title>מהו למעשה מחשב</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>reuven</o:Author>
+  <o:Template>Normal</o:Template>
+  <o:LastAuthor>Asus</o:LastAuthor>
+  <o:Revision>12</o:Revision>
+  <o:TotalTime>23</o:TotalTime>
+  <o:Created>2006-11-09T17:12:00Z</o:Created>
+  <o:LastSaved>2013-10-13T18:04:00Z</o:LastSaved>
+  <o:Pages>1</o:Pages>
+  <o:Words>146</o:Words>
+  <o:Characters>835</o:Characters>
+  <o:Company> </o:Company>
+  <o:Lines>6</o:Lines>
+  <o:Paragraphs>1</o:Paragraphs>
+  <o:CharactersWithSpaces>980</o:CharactersWithSpaces>
+  <o:Version>14.00</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:DoNotOrganizeInFolder/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]-->
+<link rel=themeData href="BinaryNumbers_themedata.thmx">
+<link rel=colorSchemeMapping href="BinaryNumbers_colorschememapping.xml">
+<!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:Zoom>140</w:Zoom>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackFormatting/>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:DoNotPromoteQF/>
+  <w:LidThemeOther>EN-US</w:LidThemeOther>
+  <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
+  <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SnapToGridInCell/>
+   <w:ApplyBreakingRules/>
+   <w:WrapTextWithPunct/>
+   <w:UseAsianBreakRules/>
+   <w:SplitPgBreakAndParaMark/>
+  </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+  <m:mathPr>
+   <m:mathFont m:val="Cambria Math"/>
+   <m:brkBin m:val="before"/>
+   <m:brkBinSub m:val="&#45;-"/>
+   <m:smallFrac m:val="off"/>
+   <m:dispDef/>
+   <m:lMargin m:val="0"/>
+   <m:rMargin m:val="0"/>
+   <m:defJc m:val="centerGroup"/>
+   <m:wrapIndent m:val="1440"/>
+   <m:intLim m:val="subSup"/>
+   <m:naryLim m:val="undOvr"/>
+  </m:mathPr></w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="true"
+  DefSemiHidden="true" DefQFormat="false" DefPriority="99"
+  LatentStyleCount="267">
+  <w:LsdException Locked="false" Priority="0" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Normal"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="heading 1"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 2"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 3"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 4"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 5"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 6"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 7"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 8"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 9"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 1"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 2"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 3"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 4"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 5"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 6"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 7"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 8"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 9"/>
+  <w:LsdException Locked="false" Priority="35" QFormat="true" Name="caption"/>
+  <w:LsdException Locked="false" Priority="10" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Title"/>
+  <w:LsdException Locked="false" Priority="1" Name="Default Paragraph Font"/>
+  <w:LsdException Locked="false" Priority="11" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtitle"/>
+  <w:LsdException Locked="false" Priority="22" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Strong"/>
+  <w:LsdException Locked="false" Priority="20" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Emphasis"/>
+  <w:LsdException Locked="false" Priority="59" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Table Grid"/>
+  <w:LsdException Locked="false" UnhideWhenUsed="false" Name="Placeholder Text"/>
+  <w:LsdException Locked="false" Priority="1" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="No Spacing"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 1"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 1"/>
+  <w:LsdException Locked="false" UnhideWhenUsed="false" Name="Revision"/>
+  <w:LsdException Locked="false" Priority="34" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="List Paragraph"/>
+  <w:LsdException Locked="false" Priority="29" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Quote"/>
+  <w:LsdException Locked="false" Priority="30" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Quote"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 1"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 1"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 2"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 2"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 2"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 3"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 3"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 3"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 4"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 4"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 4"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 5"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 5"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 5"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 6"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 6"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 6"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="19" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtle Emphasis"/>
+  <w:LsdException Locked="false" Priority="21" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Emphasis"/>
+  <w:LsdException Locked="false" Priority="31" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtle Reference"/>
+  <w:LsdException Locked="false" Priority="32" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Reference"/>
+  <w:LsdException Locked="false" Priority="33" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Book Title"/>
+  <w:LsdException Locked="false" Priority="37" Name="Bibliography"/>
+  <w:LsdException Locked="false" Priority="39" QFormat="true" Name="TOC Heading"/>
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:David;
+	panose-1:2 14 5 2 6 4 1 1 1 1;
+	mso-font-charset:177;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:2049 0 0 0 32 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0in;
+	margin-bottom:.0001pt;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	direction:rtl;
+	unicode-bidi:embed;
+	font-size:12.0pt;
+	font-family:"Times New Roman","serif";
+	mso-fareast-font-family:"Times New Roman";}
+p
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman","serif";
+	mso-fareast-font-family:"Times New Roman";}
+span.SpellE
+	{mso-style-name:"";
+	mso-spl-e:yes;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-size:10.0pt;
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:1.0in 1.25in 1.0in 1.25in;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;
+	mso-gutter-direction:rtl;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"\05D8\05D1\05DC\05D4 \05E8\05D2\05D9\05DC\05D4";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-parent:"";
+	mso-padding-alt:0in 5.4pt 0in 5.4pt;
+	mso-para-margin:0in;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman","serif";}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1026"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=EN-US style='tab-interval:.5in'>
+
+<div class=WordSection1 dir=RTL>
+
+<p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+150%'><b><span lang=HE style='font-family:"David","sans-serif"'>עמ' </span></b><span
+dir=LTR></span><b><span dir=LTR style='mso-bidi-font-family:David'><span
+dir=LTR></span>7<o:p></o:p></span></b></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;line-height:150%'><b><span
+lang=HE style='font-family:"David","sans-serif"'>בסיס בינארי (2)<span
+style='mso-spacerun:yes'>  </span></span></b><b><span dir=LTR style='mso-bidi-font-family:
+David'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;line-height:150%'><span
+lang=HE style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;
+mso-hansi-font-family:Arial'>מחשבים פועלים בשיטה הבינארית, בשיטה זו שני מספרים
+בלבד: '0' ו-'1'. אלו הם שני מצבים של מעגל חשמלי -<span
+style='mso-spacerun:yes'>  </span>מפסק סגור (יש מתח) ,מפסק פתוח<span
+style='mso-spacerun:yes'>  </span>(אין מתח).</span><b><span lang=HE
+style='font-family:"David","sans-serif"'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>שיטת <span class=SpellE>תיכנות</span> זו נקראת שפת מכונה וזו למעשה השפה
+בה פועל המחשב.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span dir=LTR
+style='font-family:"Arial","sans-serif";mso-bidi-font-family:David'><o:p>&nbsp;</o:p></span></p>
+
+<div align=center dir=rtl>
+
+<table class=MsoNormalTable dir=rtl border=1 cellspacing=0 cellpadding=0
+ style='mso-cellspacing:0in;mso-yfti-tbllook:1184;mso-padding-alt:0in 0in 0in 0in;
+ mso-table-dir:bidi'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;height:19.95pt'>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset;border-left:
+  inset;border-bottom:solid windowtext;border-right:solid windowtext;
+  border-width:1.0pt;mso-border-top-alt:inset .75pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:solid .5pt;mso-border-color-alt:
+  windowtext;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><b><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>1</span></b><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-bottom:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-bottom-alt:
+  solid windowtext .5pt;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;
+  height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><b><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>2</span></b><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-bottom:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-bottom-alt:
+  solid windowtext .5pt;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;
+  height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><b><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>4</span></b><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border:inset 1.0pt;border-bottom:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-bottom-alt:
+  solid windowtext .5pt;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;
+  height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><b><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>8</span></b><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-bottom:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-bottom-alt:
+  solid windowtext .5pt;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;
+  height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><b><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>16</span></b><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-bottom:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-bottom-alt:
+  solid windowtext .5pt;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;
+  height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><b><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>32</span></b><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-bottom:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-bottom-alt:
+  solid windowtext .5pt;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;
+  height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><b><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>64</span></b><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border:inset 1.0pt;border-bottom:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-bottom-alt:
+  solid windowtext .5pt;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;
+  height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><b><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>128</span></b><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#E5E5E5;padding:0in 5.4pt 0in 5.4pt;
+  height:19.95pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><b><span lang=HE style='font-family:"David","sans-serif"'>המספר</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;height:14.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border:solid windowtext 1.0pt;
+  border-left:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-left-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2;height:15.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border:solid windowtext 1.0pt;
+  border-left:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-left-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>2</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3;height:14.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border:solid windowtext 1.0pt;
+  border-left:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-left-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>3</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4;height:14.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border:solid windowtext 1.0pt;
+  border-left:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-left-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>4</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;height:15.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border:solid windowtext 1.0pt;
+  border-left:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-left-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>5</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:6;height:14.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border:solid windowtext 1.0pt;
+  border-left:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-left-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>6</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:7;height:14.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border:solid windowtext 1.0pt;
+  border-left:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-left-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:solid windowtext;
+  border-left:inset;border-bottom:solid windowtext;border-right:inset;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:solid .5pt;mso-border-right-alt:inset .75pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>7</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:8;height:15.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border-top:solid windowtext;
+  border-left:inset;border-bottom:inset;border-right:solid windowtext;
+  border-width:1.0pt;mso-border-top-alt:solid .5pt;mso-border-left-alt:inset .75pt;
+  mso-border-bottom-alt:inset .75pt;mso-border-right-alt:solid .5pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-top:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-top-alt:
+  solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-top:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-top-alt:
+  solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border:inset 1.0pt;border-top:solid windowtext 1.0pt;
+  mso-border-alt:inset windowtext .75pt;mso-border-top-alt:solid windowtext .5pt;
+  padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>8</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-top:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-top-alt:
+  solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-top:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-top-alt:
+  solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border:inset 1.0pt;border-top:
+  solid windowtext 1.0pt;mso-border-alt:inset windowtext .75pt;mso-border-top-alt:
+  solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border:inset 1.0pt;border-top:solid windowtext 1.0pt;
+  mso-border-alt:inset windowtext .75pt;mso-border-top-alt:solid windowtext .5pt;
+  padding:0in 5.4pt 0in 5.4pt;height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:solid windowtext 1.0pt;
+  border-left:none;border-bottom:inset 1.0pt;border-right:inset 1.0pt;
+  mso-border-top-alt:solid windowtext .5pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:inset windowtext .75pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:15.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>8</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:9;height:14.2pt'>
+  <td width=308 colspan=8 valign=top style='width:230.7pt;border:solid windowtext 1.0pt;
+  border-top:none;mso-border-left-alt:solid windowtext .5pt;mso-border-bottom-alt:
+  solid windowtext .5pt;mso-border-right-alt:solid windowtext .5pt;padding:
+  0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>...</span><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-bottom-alt:solid windowtext .5pt;mso-border-right-alt:solid windowtext .5pt;
+  background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>...</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:10;height:14.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border:solid windowtext 1.0pt;
+  border-top:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-top-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:inset 1.0pt;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>0</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:inset 1.0pt;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>131</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:11;height:14.2pt'>
+  <td width=308 colspan=8 valign=top style='width:230.7pt;border:solid windowtext 1.0pt;
+  border-top:inset 1.0pt;mso-border-alt:solid windowtext .5pt;mso-border-top-alt:
+  inset windowtext .75pt;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=RTL></span><span lang=HE style='font-family:"David","sans-serif"'><span
+  dir=RTL></span>...</span><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:solid windowtext .5pt;
+  mso-border-right-alt:solid windowtext .5pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>...</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:12;mso-yfti-lastrow:yes;height:14.2pt'>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset;border-left:
+  solid windowtext;border-bottom:inset;border-right:solid windowtext;
+  border-width:1.0pt;mso-border-top-alt:inset .75pt;mso-border-left-alt:solid .5pt;
+  mso-border-bottom-alt:inset .75pt;mso-border-right-alt:solid .5pt;mso-border-color-alt:
+  windowtext;padding:0in 5.4pt 0in 5.4pt;height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:inset 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:inset 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:inset 1.0pt;border-left:
+  none;border-bottom:inset 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:inset 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:inset 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:28.85pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:inset 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=38 valign=top style='width:.4in;border-top:inset 1.0pt;border-left:
+  none;border-bottom:inset 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:solid windowtext .5pt;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>1</span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=59 valign=top style='width:44.55pt;border-top:inset 1.0pt;
+  border-left:none;border-bottom:inset 1.0pt;border-right:solid windowtext 1.0pt;
+  mso-border-top-alt:inset windowtext .75pt;mso-border-bottom-alt:inset windowtext .75pt;
+  mso-border-right-alt:solid windowtext .5pt;background:#F2F2F2;padding:0in 5.4pt 0in 5.4pt;
+  height:14.2pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><b><span
+  lang=HE style='font-family:"David","sans-serif"'><span dir=RTL></span>255</span></b><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>המספר </span><sub><span lang=HE style='font-family:"Arial","sans-serif"'>(10</span></sub><sub><span
+lang=HE style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;
+mso-hansi-font-family:Arial'>)</span></sub><span lang=HE style='font-family:
+"David","sans-serif";mso-ascii-font-family:Arial;mso-hansi-font-family:Arial'>131
+=<span style='mso-spacerun:yes'>  </span></span><sub><span lang=HE
+style='font-family:"Arial","sans-serif"'>(2)</span></sub><span lang=HE
+style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>10000011</span><span dir=LTR style='font-family:"Arial","sans-serif";
+mso-bidi-font-family:David'><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>ב-8 ביט ניתן לייצג 256 מספרים בין '0' ל-'255' .</span><span dir=LTR
+style='font-family:"Arial","sans-serif";mso-bidi-font-family:David'><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>המספרים (2, 4, 8...) הם חזקות של 2.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>כך למשל רוחב כתובות של 64 ביט = 18,446,744,073,709,551,616 ( 2</span><b><sup><span
+lang=HE style='font-size:14.0pt;line-height:150%;font-family:"David","sans-serif";
+mso-ascii-font-family:Arial;mso-hansi-font-family:Arial'>64</span></sup></b><span
+lang=HE style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;
+mso-hansi-font-family:Arial'>, כולל 0).<br>
+השיטה הבינארית יעילה ביותר לאכסון מספרים. במחשבי פנטיום ומעלה (</span><span
+dir=LTR style='font-family:"Arial","sans-serif";mso-bidi-font-family:David'>Pentium
+Class</span><span dir=RTL></span><span lang=HE style='font-family:"David","sans-serif";
+mso-ascii-font-family:Arial;mso-hansi-font-family:Arial'><span dir=RTL></span>)
+יש מרחב כתובות של 36 ביט (8 <span class=SpellE>ג'יגה</span>).<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:"David","sans-serif";mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>בני האדם, משתמשים בשיטה העשרונית (דצימלית) לרישום מספרים כלומר ספירה
+בבסיס 10. <o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:"David","sans-serif"'>נהוג לייצג מספר כאשר הבסיס שלו מופיע
+בצורה מוקטנת בין סוגריים בצד המספר.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:"David","sans-serif"'>לדוגמא: המספר 131 בבסיס 10 יירשם בצורה
+הבאה:<span style='mso-spacerun:yes'>   </span></span><span dir=LTR></span><span
+dir=LTR style='mso-bidi-font-family:David'><span dir=LTR></span>131<sub>(10)</sub></span><span
+dir=RTL></span><span lang=HE style='font-family:"David","sans-serif"'><span
+dir=RTL></span>.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE><o:p>&nbsp;</o:p></span></p>
+
+</div>
+
+</body>
+
+</html>

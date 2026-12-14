@@ -1,0 +1,6 @@
+<xml xmlns:o="urn:schemas-microsoft-com:office:office">
+ <o:MainFile HRef="test2.htm"/>
+ <o:File HRef="test2_image001.jpg"/>
+ <o:File HRef="test2_image002.gif"/>
+ <o:File HRef="test2_filelist.xml"/>
+</xml>

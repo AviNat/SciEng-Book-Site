@@ -1,0 +1,520 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1255">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 11">
+<meta name=Originator content="Microsoft Word 11">
+<link rel=File-List href="tigbur5_filelist.xml">
+<link rel=Edit-Time-Data href="tigbur5_editdata.mso">
+<link rel=OLE-Object-Data href="tigbur5_oledata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title>Tiny Light Sensor with Logic Output Draws Less Than 10µA</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>technologia</o:Author>
+  <o:Template>Normal</o:Template>
+  <o:LastAuthor>tech</o:LastAuthor>
+  <o:Revision>2</o:Revision>
+  <o:TotalTime>6</o:TotalTime>
+  <o:Created>2010-05-28T08:30:00Z</o:Created>
+  <o:LastSaved>2010-05-28T08:30:00Z</o:LastSaved>
+  <o:Pages>1</o:Pages>
+  <o:Words>149</o:Words>
+  <o:Characters>748</o:Characters>
+  <o:Lines>6</o:Lines>
+  <o:Paragraphs>1</o:Paragraphs>
+  <o:CharactersWithSpaces>896</o:CharactersWithSpaces>
+  <o:Version>11.9999</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:DoNotOrganizeInFolder/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:Zoom>0</w:Zoom>
+  <w:PunctuationKerning/>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SnapToGridInCell/>
+   <w:WrapTextWithPunct/>
+   <w:UseAsianBreakRules/>
+   <w:UseWord2002TableStyleRules/>
+  </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+ </w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" LatentStyleCount="156">
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:David;
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:177;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:6145 0 0 0 32 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	direction:rtl;
+	unicode-bidi:embed;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+h1
+	{mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	mso-outline-level:1;
+	font-size:14.0pt;
+	font-family:"Times New Roman";
+	color:#3C5168;}
+a:link, span.MsoHyperlink
+	{color:#0D5B95;
+	mso-text-animation:none;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:purple;
+	text-decoration:underline;
+	text-underline:single;}
+@page Section1
+	{size:595.3pt 841.9pt;
+	margin:26.95pt 90.0pt 72.0pt 90.0pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;
+	mso-gutter-direction:rtl;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:48111954;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-950622114 -2103007060 67698713 67698715 67698703 67698713 67698715 67698703 67698713 67698715;}
+@list l0:level1
+	{mso-level-number-format:hebrew-1;
+	mso-level-tab-stop:36.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level2
+	{mso-level-tab-stop:72.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level3
+	{mso-level-tab-stop:108.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level4
+	{mso-level-tab-stop:144.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level5
+	{mso-level-tab-stop:180.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level6
+	{mso-level-tab-stop:216.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level7
+	{mso-level-tab-stop:252.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level8
+	{mso-level-tab-stop:288.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level9
+	{mso-level-tab-stop:324.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1
+	{mso-list-id:350882276;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-289114688 739917722 67698713 67698715 67698703 67698713 67698715 67698703 67698713 67698715;}
+@list l1:level1
+	{mso-level-number-format:hebrew-1;
+	mso-level-tab-stop:36.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level2
+	{mso-level-tab-stop:72.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level3
+	{mso-level-tab-stop:108.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level4
+	{mso-level-tab-stop:144.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level5
+	{mso-level-tab-stop:180.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level6
+	{mso-level-tab-stop:216.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level7
+	{mso-level-tab-stop:252.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level8
+	{mso-level-tab-stop:288.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level9
+	{mso-level-tab-stop:324.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"טבלה רגילה";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-ansi-language:#0400;
+	mso-fareast-language:#0400;
+	mso-bidi-language:#0400;}
+table.MsoTableGrid
+	{mso-style-name:"טבלת רשת";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-ansi-language:#0400;
+	mso-fareast-language:#0400;
+	mso-bidi-language:#0400;}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="3074"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=EN-US link="#0D5B95" vlink=purple style='tab-interval:36.0pt'>
+
+<div class=Section1 dir=RTL>
+
+<p class=MsoNormal dir=RTL><span dir=LTR><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+150%'><b><span lang=HE style='font-family:David'>בוחן מגברי שרת<o:p></o:p></span></b></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:David'>עליכם לענות על 2 מבין 3 התרגילים המצורפים.<o:p></o:p></span></p>
+
+<p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+150%'><b><span lang=HE style='font-family:David'>תרגיל 1<o:p></o:p></span></b></p>
+
+<div align=right dir=rtl>
+
+<table class=MsoTableGrid dir=rtl border=1 cellspacing=0 cellpadding=0
+ style='margin-left:-65.3pt;border-collapse:collapse;border:none;mso-border-alt:
+ solid windowtext .5pt;mso-yfti-tbllook:480;mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+ mso-table-dir:bidi;mso-border-insideh:.5pt solid windowtext;mso-border-insidev:
+ .5pt solid windowtext'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td width=297 valign=top style='width:222.5pt;border:solid windowtext 1.0pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right;line-height:
+  150%'><span lang=HE style='font-family:David'>נתון: הטרנזיסטור במעגל שמופיע
+  באיור נכנס לרוויה ברמת מתח בסיס של 3 וולט <o:p></o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:35.7pt;text-align:
+  right;text-indent:-17.85pt;mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span
+  lang=HE style='font-family:David;mso-fareast-font-family:David'><span
+  style='mso-list:Ignore'>א.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+  David'>במעגל המצורף נפלה טעות. מה הטעות וכיצד תתקנו אותה? <o:p></o:p></span></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:35.7pt;text-align:
+  right;text-indent:-17.85pt;mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span
+  lang=HE style='font-family:David;mso-fareast-font-family:David'><span
+  style='mso-list:Ignore'>ב.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+  David'>בהתייחס לסעיף א' חשבו את ערכי הנגדים </span></span><span dir=LTR
+  style='mso-bidi-font-family:David'>R1</span><span dir=RTL></span><span
+  lang=HE style='font-family:David'><span dir=RTL></span> ו- </span><span
+  dir=LTR style='mso-bidi-font-family:David'>R2</span><span dir=RTL></span><span
+  lang=HE style='font-family:David'><span dir=RTL></span>, </span><span
+  dir=LTR style='mso-bidi-font-family:David'>R3</span><span dir=RTL></span><span
+  lang=HE style='font-family:David'><span dir=RTL></span> ו-</span><span
+  dir=LTR style='mso-bidi-font-family:David'>R4</span><span dir=RTL></span><span
+  style='font-family:David'><span dir=RTL></span> <span lang=HE>שיגרמו למתח של
+  3 וולט בבסיס הטרנזיסטור.<o:p></o:p></span></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:35.7pt;text-align:
+  right;text-indent:-17.85pt;mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span
+  lang=HE style='font-family:David;mso-fareast-font-family:David'><span
+  style='mso-list:Ignore'>ג.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+  David'>בהתייחס לסעיף א' שרטטו את אופיין המתח במוצא מגבר השרת.</span></span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:35.7pt;text-align:
+  right;text-indent:-17.85pt;mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span
+  lang=HE style='font-family:David;mso-fareast-font-family:David'><span
+  style='mso-list:Ignore'>ד.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+  David'>בהתייחס לסעיף א' שרטטו את אופיין המתח </span></span><span dir=LTR
+  style='mso-bidi-font-family:David'>Vout</span><span dir=RTL></span><span
+  lang=HE style='font-family:David'><span dir=RTL></span> במוצא הטרנזיסטור בין
+  המצבים רוויה וקטעון.<span style='mso-spacerun:yes'>  </span></span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=LTR style='mso-bidi-font-family:David'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=339 valign=top style='width:254.5pt;border:solid windowtext 1.0pt;
+  border-right:none;mso-border-right-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=right dir=RTL style='text-align:left;line-height:
+  150%'><span dir=LTR><!--[if gte vml 1]><v:shapetype id="_x0000_t75"
+   coordsize="21600,21600" o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe"
+   filled="f" stroked="f">
+   <v:stroke joinstyle="miter"/>
+   <v:formulas>
+    <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+    <v:f eqn="sum @0 1 0"/>
+    <v:f eqn="sum 0 0 @1"/>
+    <v:f eqn="prod @2 1 2"/>
+    <v:f eqn="prod @3 21600 pixelWidth"/>
+    <v:f eqn="prod @3 21600 pixelHeight"/>
+    <v:f eqn="sum @0 0 1"/>
+    <v:f eqn="prod @6 1 2"/>
+    <v:f eqn="prod @7 21600 pixelWidth"/>
+    <v:f eqn="sum @8 21600 0"/>
+    <v:f eqn="prod @7 21600 pixelHeight"/>
+    <v:f eqn="sum @10 21600 0"/>
+   </v:formulas>
+   <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+   <o:lock v:ext="edit" aspectratio="t"/>
+  </v:shapetype><v:shape id="_x0000_i1025" type="#_x0000_t75" style='width:243.75pt;
+   height:180pt'>
+   <v:imagedata src="tigbur5_image001.gif" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img width=325 height=240
+  src="tigbur5_image001.gif" v:shapes="_x0000_i1025"><![endif]></span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+150%'><span lang=HE style='font-family:David'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+150%'><b><span lang=HE style='font-family:David'>תרגיל 2<o:p></o:p></span></b></p>
+
+<div align=right dir=rtl>
+
+<table class=MsoTableGrid dir=rtl border=1 cellspacing=0 cellpadding=0
+ style='margin-left:-65.3pt;border-collapse:collapse;border:none;mso-border-alt:
+ solid windowtext .5pt;mso-yfti-tbllook:480;mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+ mso-table-dir:bidi;mso-border-insideh:.5pt solid windowtext;mso-border-insidev:
+ .5pt solid windowtext'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes;
+  height:157.1pt'>
+  <td width=324 valign=top style='width:243.0pt;border:solid windowtext 1.0pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:157.1pt'>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right'><span lang=HE
+  style='font-family:David'>נתון המעגל הבא:<o:p></o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right'><span lang=HE
+  style='font-family:David'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right'><span lang=HE
+  style='font-family:David'>מתחי ההזנה של המגבר </span><span dir=LTR
+  style='mso-bidi-font-family:David'><!--[if gte vml 1]><v:shape id="_x0000_i1026"
+   type="#_x0000_t75" style='width:32.25pt;height:14.25pt' fillcolor="window">
+   <v:imagedata src="tigbur5_image008.wmz" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img width=43 height=19
+  src="tigbur5_image003.gif" v:shapes="_x0000_i1026"><![endif]></span><span
+  dir=RTL></span><span lang=HE style='font-family:David'><span dir=RTL></span>.<span
+  style='mso-spacerun:yes'>  </span>נתון גם<span style='mso-spacerun:yes'> 
+  </span></span><span dir=LTR style='mso-bidi-font-family:David'>V1=6V</span><span
+  dir=RTL></span><span style='font-family:David'><span dir=RTL></span> <span
+  lang=HE>.<o:p></o:p></span></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right'><span lang=HE
+  style='font-family:David'><span style='mso-tab-count:1'>            </span><o:p></o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right;text-indent:
+  19.85pt'><span lang=HE style='font-family:David'>א. חשבו את המתח בנקודה </span><span
+  dir=LTR style='mso-bidi-font-family:David'>B</span><span dir=RTL></span><span
+  lang=HE style='font-family:David'><span dir=RTL></span> .</span><span
+  dir=LTR></span><span dir=LTR style='mso-bidi-font-family:David'><span
+  dir=LTR></span><span style='mso-spacerun:yes'>       </span></span><span
+  dir=RTL></span><span style='font-family:David'><span dir=RTL></span><span
+  style='mso-spacerun:yes'> </span><span lang=HE><o:p></o:p></span></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right;text-indent:
+  19.85pt'><span lang=HE style='font-family:David'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right;text-indent:
+  19.85pt'><span lang=HE style='font-family:David'>ב. מהו המתח בנקודה<span
+  style='mso-spacerun:yes'>  </span></span><span dir=LTR style='mso-bidi-font-family:
+  David'>A</span><span dir=RTL></span><span lang=HE style='font-family:David'><span
+  dir=RTL></span> ?<o:p></o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right;text-indent:
+  19.85pt'><span dir=LTR></span><span dir=LTR style='mso-bidi-font-family:David'><span
+  dir=LTR></span><span style='mso-spacerun:yes'>                       </span></span><span
+  lang=HE style='font-family:David'><o:p></o:p></span></p>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=LTR style='mso-bidi-font-family:David'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=312 valign=top style='width:234.0pt;border:solid windowtext 1.0pt;
+  border-right:none;mso-border-right-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:157.1pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><!--[if gte vml 1]><v:shape id="_x0000_s1026" type="#_x0000_t75"
+   style='position:absolute;left:0;text-align:left;margin-left:36pt;
+   margin-top:4.55pt;width:162pt;height:152.5pt;z-index:1;
+   mso-position-horizontal-relative:text;mso-position-vertical-relative:text'>
+   <v:imagedata src="tigbur5_image004.png" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><span style='mso-ignore:vglayout;
+  position:absolute;z-index:1;left:0px;margin-left:48px;margin-top:6px;
+  width:216px;height:203px'><img width=216 height=203 src="tigbur5_image005.gif"
+  v:shapes="_x0000_s1026"></span><![endif]><span dir=LTR style='mso-bidi-font-family:
+  David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+150%'><b><span lang=HE style='font-family:David'>תרגיל 3<o:p></o:p></span></b></p>
+
+<div align=right dir=rtl>
+
+<table class=MsoTableGrid dir=rtl border=1 cellspacing=0 cellpadding=0
+ style='margin-left:-65.3pt;border-collapse:collapse;border:none;mso-border-alt:
+ solid windowtext .5pt;mso-yfti-tbllook:480;mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+ mso-table-dir:bidi;mso-border-insideh:.5pt solid windowtext;mso-border-insidev:
+ .5pt solid windowtext'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes;
+  height:204.9pt'>
+  <td width=264 valign=top style='width:198.0pt;border:solid windowtext 1.0pt;
+  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:204.9pt'>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right;line-height:
+  150%'><span lang=HE style='font-family:David'>נתון המעגל הבא:<o:p></o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:36.0pt;text-align:
+  right;text-indent:-18.0pt;mso-list:l1 level1 lfo4;tab-stops:list 36.0pt'><![if !supportLists]><span
+  lang=HE style='font-family:David;mso-fareast-font-family:David'><span
+  style='mso-list:Ignore'>א.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+  David'>שרטטו את אופיין המתח על הנגד </span></span><span dir=LTR
+  style='mso-bidi-font-family:David'>R1</span><span dir=RTL></span><span
+  lang=HE style='font-family:David'><span dir=RTL></span><span
+  style='mso-spacerun:yes'>  </span>בתלות במתחי המבוא של מגבר השרת. ונגד </span><span
+  dir=LTR style='mso-bidi-font-family:David'>Rx</span><span dir=RTL></span><span
+  lang=HE style='font-family:David'><span dir=RTL></span> מכויל למחצית ההתנגדות
+  הרשומה.<o:p></o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:18.0pt;text-align:
+  right'><span dir=LTR style='mso-bidi-font-family:David'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:35.7pt;text-align:
+  right;text-indent:-17.85pt;mso-list:l1 level1 lfo4;tab-stops:list 36.0pt'><![if !supportLists]><span
+  lang=HE style='font-family:David;mso-fareast-font-family:David'><span
+  style='mso-list:Ignore'>ב.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+  David'>מהי רמת<span style='mso-spacerun:yes'>  </span>המתח בכניסה (+) של מגבר
+  השרת?<o:p></o:p></span></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right'><span dir=LTR
+  style='mso-bidi-font-family:David'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:35.7pt;text-align:
+  right;text-indent:-17.85pt;mso-list:l1 level1 lfo4;tab-stops:list 36.0pt'><![if !supportLists]><span
+  lang=HE style='font-family:David;mso-fareast-font-family:David'><span
+  style='mso-list:Ignore'>ג.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+  David'>מהי רמת המתח המכסימלי בכניסה (–) של מגבר השרת?</span></span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='text-align:right'><span dir=LTR
+  style='mso-bidi-font-family:David'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal align=left dir=RTL style='margin-right:35.7pt;text-align:
+  right;text-indent:-17.85pt;mso-list:l1 level1 lfo4;tab-stops:list 36.0pt'><![if !supportLists]><span
+  lang=HE style='font-family:David;mso-fareast-font-family:David'><span
+  style='mso-list:Ignore'>ד.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+  David'>מה תעשו כדי להגדיל את החלק החיובי של האופיין על חשבון החלק השלילי?</span></span><span
+  dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+  <td width=372 valign=top style='width:279.0pt;border:solid windowtext 1.0pt;
+  border-right:none;mso-border-right-alt:solid windowtext .5pt;mso-border-alt:
+  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:204.9pt'>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span lang=HE><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+  150%'><span dir=LTR><!--[if gte vml 1]><v:shape id="_x0000_i1027" type="#_x0000_t75"
+   style='width:269.25pt;height:164.25pt' o:ole="">
+   <v:imagedata src="tigbur5_image006.png" o:title=""/>
+  </v:shape><![endif]--><![if !vml]><img width=359 height=219
+  src="tigbur5_image007.jpg" v:shapes="_x0000_i1027"><![endif]><!--[if gte mso 9]><xml>
+   <o:OLEObject Type="Embed" ProgID="PBrush" ShapeID="_x0000_i1027"
+    DrawAspect="Content" ObjectID="_1336551666">
+   </o:OLEObject>
+  </xml><![endif]--></span><span dir=LTR style='mso-bidi-font-family:David'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class=MsoNormal align=center dir=RTL style='text-align:center;line-height:
+150%'><span lang=HE style='font-family:David'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal dir=RTL><span lang=HE><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal dir=RTL><span lang=HE><o:p>&nbsp;</o:p></span></p>
+
+</div>
+
+</body>
+
+</html>

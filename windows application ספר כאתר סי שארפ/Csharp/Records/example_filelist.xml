@@ -1,0 +1,8 @@
+<xml xmlns:o="urn:schemas-microsoft-com:office:office">
+ <o:MainFile HRef="example.htm"/>
+ <o:File HRef="example_themedata.thmx"/>
+ <o:File HRef="example_colorschememapping.xml"/>
+ <o:File HRef="example_image001.png"/>
+ <o:File HRef="example_image002.jpg"/>
+ <o:File HRef="example_filelist.xml"/>
+</xml>

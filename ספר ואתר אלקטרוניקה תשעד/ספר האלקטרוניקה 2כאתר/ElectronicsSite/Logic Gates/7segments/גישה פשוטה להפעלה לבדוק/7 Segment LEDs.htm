@@ -1,0 +1,95 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0071)http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node7.html -->
+<!--Converted with LaTeX2HTML 98.1p1 release (March 2nd, 1998)
+originally by Nikos Drakos (nikos@cbl.leeds.ac.uk), CBLU, University of Leeds
+* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
+* with significant contributions from:
+  Jens Lippmann, Marek Rouchal, Martin Wilck and others --><HTML><HEAD><TITLE>7 Segment LEDs</TITLE>
+<META content="7 Segment LEDs" name=description>
+<META content=Components name=keywords>
+<META content=document name=resource-type>
+<META content=global name=distribution>
+<META http-equiv=Content-Type content="text/html; charset=iso-8859-1"><LINK 
+href="7 Segment LEDs_files/Components.css" rel=STYLESHEET><LINK 
+href="node6.html" rel=previous><LINK href="node6.html" rel=up><LINK 
+href="node8.html" rel=next>
+<META content="MSHTML 6.00.2900.2995" name=GENERATOR></HEAD>
+<BODY text=#000000 vLink=#000080 link=#0000ff bgColor=#f0f0f0><A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node8.html" 
+name=tex2html96><IMG height=24 alt=next src="" width=37 align=bottom 
+border=0></A> <A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node6.html" 
+name=tex2html94><IMG height=24 alt=up src="" width=26 align=bottom border=0></A> 
+<A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node6.html" 
+name=tex2html90><IMG height=24 alt=previous src="" width=63 align=bottom 
+border=0></A> <BR><B>Next:</B> <A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node8.html" 
+name=tex2html97>Inputs (buttons and switches)</A> <B>Up:</B> <A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node6.html" 
+name=tex2html95>Output LEDs</A> <B>Previous:</B> <A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node6.html" 
+name=tex2html91>Output LEDs</A> <BR>
+<P><!--End of Navigation Panel-->
+<H3><A name=SECTION00024100000000000000>7 Segment LEDs</A> </H3>
+<P>The seven-segment LED display has four individual digits, each with a decimal 
+point. Each of the seven segments (and the decimal point) in a given digit 
+contains an individual LED. When a suitable voltage is applied to a given 
+segment LED, current flows through and illuminates that segment LED. By choosing 
+which segments to illuminate, any of the nine digits can be shown. For example, 
+as shown in the figure below, a 2 can be displayed by illuminating segments a, 
+b, d, e, and g. 
+<P><BR><BR>
+<P><!-- MATH: $\resizebox*{0.95\textwidth}{!}{\includegraphics{LED7Table.ps}}$ --><IMG 
+height=211 alt=\resizebox*{0.95\textwidth}{!}{\includegraphics{LED7Table.ps}} 
+src="7 Segment LEDs_files/img7.gif" width=680 align=bottom border=0> 
+<P><BR><BR>
+<P>Seven segment displays come in two varieties - common anode (CA) and common 
+cathode (CC). In a CA display, the anodes for the seven segments and the decimal 
+point are joined into a single circuit node. To illuminate a segment in a CA 
+display, the voltage on a cathode must be at a suitably lower voltage (about 
+.7V) than the anode. In a CC display, the cathodes are joined together, and the 
+segments are illuminated by bringing the anode voltage higher than the cathode 
+node (again, by about .7V). The Digilab board uses CA displays. 
+<P>The seven LEDs in each digit are labelled a-g. Since the Digilab board uses 
+CA displays, the anodes for each of the four digits are connected in a common 
+node, so that four separate anode circuit nodes exist (one per digit). Similar 
+cathode leads from each digit have also been tied together to form seven common 
+circuit nodes, so that one node exists for each segment type. These four anode 
+and seven cathode circuit nodes are available at the J2 connector pins labelled 
+A1-A4 and CA-CG. With this scheme, any segment of any digit can be driven 
+individually. For example, to illuminate segments b and c in the second digit, 
+the b and c cathode nodes would be brought to a suitable low voltage (by 
+connecting the corresponding circuit node available at the J2 connector to 
+ground), and anode 2 would be brought to a suitable high voltage (by connecting 
+the corresponding circuit node available at the J2 connector to Vdd). 
+<P><BR><BR>
+<P><!-- MATH: $\resizebox*{0.95\textwidth}{!}{\includegraphics{LED7Diglab.ps}}$ --><IMG 
+height=265 alt=\resizebox*{0.95\textwidth}{!}{\includegraphics{LED7Diglab.ps}} 
+src="7 Segment LEDs_files/img8.gif" width=649 align=bottom border=0> 
+<P><BR><BR>
+<P>The Digilab board uses two 2-digit displays to create a single 4-digit 
+display. These displays use the reference designators DSP1 and DSP2, and they 
+appear as relatively large rectangular boxes on the silk screen. Since they 
+contain LEDs, they must be loaded into the board with the correct orientation or 
+they will not function - the displays must be loaded with the decimal points 
+nearest the slide switches. 
+<P>
+<HR>
+<A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node8.html" 
+name=tex2html96><IMG height=24 alt=next src="" width=37 align=bottom 
+border=0></A> <A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node6.html" 
+name=tex2html94><IMG height=24 alt=up src="" width=26 align=bottom border=0></A> 
+<A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node6.html" 
+name=tex2html90><IMG height=24 alt=previous src="" width=63 align=bottom 
+border=0></A> <BR><B>Next:</B> <A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node8.html" 
+name=tex2html97>Inputs (buttons and switches)</A> <B>Up:</B> <A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node6.html" 
+name=tex2html95>Output LEDs</A> <B>Previous:</B> <A 
+href="http://www.see.ed.ac.uk/~gaa/DigilabNotes/Digilab/Components/node6.html" 
+name=tex2html91>Output LEDs</A> <!--End of Navigation Panel-->
+<ADDRESS><I>Gerard A Allan <BR>2000-12-11</I> </ADDRESS></BODY></HTML>

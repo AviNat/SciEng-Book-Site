@@ -1,0 +1,10 @@
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\bin\Debug\Digital_Input.exe.config
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\bin\Debug\Digital_Input.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\bin\Debug\Digital_Input.pdb
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\obj\Debug\Digital_Input.csprojAssemblyReference.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\obj\Debug\Digital_Input.frmDigitalInput.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\obj\Debug\Digital_Input.Properties.Resources.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\obj\Debug\Digital_Input.csproj.GenerateResource.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\obj\Debug\Digital_Input.csproj.CoreCompileInputs.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\obj\Debug\Digital_Input.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Digital_Input\Digital_Input\obj\Debug\Digital_Input.pdb

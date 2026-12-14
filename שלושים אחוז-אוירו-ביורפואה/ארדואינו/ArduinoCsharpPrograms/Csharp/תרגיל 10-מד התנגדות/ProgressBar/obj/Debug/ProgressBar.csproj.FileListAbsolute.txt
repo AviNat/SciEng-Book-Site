@@ -1,0 +1,10 @@
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\bin\Debug\ProgressBar.exe.config
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\bin\Debug\ProgressBar.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\bin\Debug\ProgressBar.pdb
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\obj\Debug\ProgressBar.csprojAssemblyReference.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\obj\Debug\ProgressBar.frmProgressBar.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\obj\Debug\ProgressBar.Properties.Resources.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\obj\Debug\ProgressBar.csproj.GenerateResource.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\obj\Debug\ProgressBar.csproj.CoreCompileInputs.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\obj\Debug\ProgressBar.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\מד התקדמות\ProgressBar\obj\Debug\ProgressBar.pdb

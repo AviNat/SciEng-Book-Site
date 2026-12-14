@@ -1,0 +1,439 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1255">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 10">
+<meta name=Originator content="Microsoft Word 10">
+<link rel=File-List href="RS232.files/filelist.xml">
+<link rel=Edit-Time-Data href="RS232.files/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title>A recommended industry standard method for transmitting data</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>reuven</o:Author>
+  <o:Template>Normal</o:Template>
+  <o:LastAuthor>reuven</o:LastAuthor>
+  <o:Revision>3</o:Revision>
+  <o:TotalTime>68</o:TotalTime>
+  <o:Created>2006-12-06T20:17:00Z</o:Created>
+  <o:LastSaved>2006-12-07T20:42:00Z</o:LastSaved>
+  <o:Pages>1</o:Pages>
+  <o:Words>258</o:Words>
+  <o:Characters>1294</o:Characters>
+  <o:Company> </o:Company>
+  <o:Lines>10</o:Lines>
+  <o:Paragraphs>3</o:Paragraphs>
+  <o:CharactersWithSpaces>1549</o:CharactersWithSpaces>
+  <o:Version>10.2625</o:Version>
+ </o:DocumentProperties>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SnapToGridInCell/>
+   <w:ApplyBreakingRules/>
+   <w:WrapTextWithPunct/>
+   <w:UseAsianBreakRules/>
+  </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+ </w:WordDocument>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:David;
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:177;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:6145 0 0 0 32 0;}
+@font-face
+	{font-family:Verdana;
+	panose-1:2 11 6 4 3 5 4 4 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:536871559 0 0 0 415 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	direction:rtl;
+	unicode-bidi:embed;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	color:windowtext;}
+a:link, span.MsoHyperlink
+	{color:blue;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:purple;
+	text-decoration:underline;
+	text-underline:single;}
+p
+	{mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:8.0pt;
+	font-family:Verdana;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:#333333;}
+p.cpdictionary, li.cpdictionary, div.cpdictionary
+	{mso-style-name:cpdictionary;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:Verdana;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:#FFA800;
+	font-weight:bold;}
+@page Section1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 90.0pt 72.0pt 90.0pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;
+	mso-gutter-direction:rtl;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:57755011;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-829666972 1126352038 67698713 67698715 67698703 67698713 67698715 67698703 67698713 67698715;}
+@list l0:level1
+	{mso-level-number-format:hebrew-1;
+	mso-level-tab-stop:36.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level2
+	{mso-level-tab-stop:72.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level3
+	{mso-level-tab-stop:108.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level4
+	{mso-level-tab-stop:144.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level5
+	{mso-level-tab-stop:180.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level6
+	{mso-level-tab-stop:216.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level7
+	{mso-level-tab-stop:252.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level8
+	{mso-level-tab-stop:288.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level9
+	{mso-level-tab-stop:324.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"טבלה רגילה";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";}
+table.MsoTableGrid
+	{mso-style-name:"טבלת רשת";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="2050"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=EN-US link=blue vlink=purple style='tab-interval:36.0pt'>
+
+<div class=Section1 dir=RTL>
+
+<p dir=RTL style='margin:0cm;margin-bottom:.0001pt;text-align:right;line-height:
+150%;direction:rtl;unicode-bidi:embed'><b><span lang=HE style='font-size:12.0pt;
+line-height:150%;font-family:David'>יציאה טורית</span></b><b><span dir=LTR
+style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><u><span lang=HE
+style='font-family:David'>חומרי רקע </span></u><u><span dir=LTR
+style='mso-bidi-font-family:David'><o:p></o:p></span></u></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+lang=HE style='font-family:David'><span dir=RTL></span><span
+style='mso-spacerun:yes'> </span>פרוייקטים באלקטרוניקה מבוססי וויזואל
+בייסיק<span style='mso-spacerun:yes'>    </span><a
+href="http://galium.co.il/vbe/"><span lang=EN-US dir=LTR style='font-family:
+"Times New Roman";mso-bidi-font-family:David'>http://galium.co.il/vbe</span><span
+dir=RTL></span><span dir=RTL></span>/</a></span><span dir=LTR style='mso-bidi-font-family:
+David'><o:p></o:p></span></p>
+
+<p dir=RTL style='margin:0cm;margin-bottom:.0001pt;text-align:right;line-height:
+150%;direction:rtl;unicode-bidi:embed'><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'><o:p>&nbsp;</o:p></span></p>
+
+<p dir=RTL style='margin:0cm;margin-bottom:.0001pt;text-align:right;line-height:
+150%;direction:rtl;unicode-bidi:embed'><span lang=HE style='font-size:12.0pt;
+line-height:150%;font-family:David'>יציאת </span><span dir=LTR
+style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'>com</span><span
+dir=RTL></span><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><span dir=RTL></span> היא יציאה בעלת 9 פין (או 25 פינים
+במחשבים מלפני מספר דורות)<span style='mso-spacerun:yes'>  </span>ומיועדת להעברת
+מידע דו כיוונית באמצעות פרוטוקול הנקרא </span><span dir=LTR style='font-size:
+12.0pt;line-height:150%;mso-bidi-font-family:David'>RS232</span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span>, המידע מועבר בצורה טורית כלומר משדר את האותות &quot;0&quot; ו
+–&quot;1&quot; אחד אחרי השני (לעומת היציאה המקבילית המעבירה את הנתונים
+במקביל).<span style='mso-spacerun:yes'>  </span></span><span dir=LTR
+style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'><o:p></o:p></span></p>
+
+<p dir=RTL style='margin:0cm;margin-bottom:.0001pt;text-align:right;line-height:
+150%;direction:rtl;unicode-bidi:embed'><span lang=HE style='font-size:12.0pt;
+line-height:150%;font-family:David'>היציאה הטורית היא היציאה הנפוצה ביותר והיא נחשבת
+לסטנדרט בינלאומי וקיימת כמעט בכל סוגי המחשבים ובמגוון רחב של ציוד ממוחשב. </span><span
+dir=LTR style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'><o:p></o:p></span></p>
+
+<p dir=RTL style='margin:0cm;margin-bottom:.0001pt;text-align:right;line-height:
+150%;direction:rtl;unicode-bidi:embed'><span lang=HE style='font-size:12.0pt;
+line-height:150%;font-family:David'>יתרונה הגדול במרחק השידור (100 מ' לעומת
+היציאה המקבילית שמסוגלת להעביר מידע עד 5 מ') יציאה זו גם נחשבת לאיטית ביותר
+(מהירותה המרבית היא 19200<span style='mso-spacerun:yes'>  </span>ביט לשנייה)
+וכיום מוחלפת על ידי יציאות </span><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'>USB</span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span>. </span><span dir=LTR style='font-size:12.0pt;line-height:150%;
+mso-bidi-font-family:David'><o:p></o:p></span></p>
+
+<p dir=RTL style='margin:0cm;margin-bottom:.0001pt;text-align:right;line-height:
+150%;direction:rtl;unicode-bidi:embed'><span lang=HE style='font-size:12.0pt;
+line-height:150%;font-family:David'><a href="usbToRs232.htm" target=מסגרת2>כיוון
+שציוד רב גם כיום עובד עם היציאה הטורית קיימים מתאמים <span lang=EN-US dir=LTR
+style='font-family:Verdana'>USB/COM</span><span dir=RTL></span><span dir=RTL></span>.</a>
+<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>הפרוטוקול הטורי משתמש בפינים השונים במחבר 9 פין כדי ליצור את מערכת הבקרה
+על שליחת האותות.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>ניתן להגיע אל פינים אלו בצורה ישירה באמצעות שפת תיכנות, ועל ידי כך לקבל
+אפשרות של 3 יציאות פיקוד ו-4 כניסות בקרה.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'><span style='mso-spacerun:yes'> </span><o:p></o:p></span></p>
+
+<div align=right dir=rtl>
+
+<table class=MsoTableGrid dir=rtl border=0 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-yfti-tbllook:480;mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+ mso-table-dir:bidi'>
+ <tr style='mso-yfti-irow:0;mso-yfti-lastrow:yes;height:146.25pt'>
+  <td width=284 valign=top style='width:213.05pt;padding:0cm 5.4pt 0cm 5.4pt;
+  height:146.25pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><u><span lang=HE
+  style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+  Arial'>חיבורי היציאה<o:p></o:p></span></u></p>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=LTR
+  style='font-family:Arial;mso-bidi-font-family:David'><!--[if gte vml 1]><v:shapetype
+   id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
+   path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+   <v:stroke joinstyle="miter"/>
+   <v:formulas>
+    <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+    <v:f eqn="sum @0 1 0"/>
+    <v:f eqn="sum 0 0 @1"/>
+    <v:f eqn="prod @2 1 2"/>
+    <v:f eqn="prod @3 21600 pixelWidth"/>
+    <v:f eqn="prod @3 21600 pixelHeight"/>
+    <v:f eqn="sum @0 0 1"/>
+    <v:f eqn="prod @6 1 2"/>
+    <v:f eqn="prod @7 21600 pixelWidth"/>
+    <v:f eqn="sum @8 21600 0"/>
+    <v:f eqn="prod @7 21600 pixelHeight"/>
+    <v:f eqn="sum @10 21600 0"/>
+   </v:formulas>
+   <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+   <o:lock v:ext="edit" aspectratio="t"/>
+  </v:shapetype><v:shape id="_x0000_i1025" type="#_x0000_t75" style='width:196.5pt;
+   height:120pt'>
+   <v:imagedata src="RS232.files/image001.jpg" o:title="מעגל%20יציאה"
+    cropbottom="30349f" cropright="39201f"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=262 height=160
+  src="RS232.files/image002.jpg" v:shapes="_x0000_i1025"><![endif]><o:p></o:p></span></p>
+  </td>
+  <td width=390 valign=top style='width:292.45pt;padding:0cm 5.4pt 0cm 5.4pt;
+  height:146.25pt'>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span dir=RTL></span><span
+  lang=HE style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+  Arial'><span dir=RTL></span><span style='mso-spacerun:yes'>               
+  </span><u>חיבורי הכניסה<o:p></o:p></u></span></p>
+  <p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+  style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+  Arial'><span style='mso-spacerun:yes'>             </span></span><span
+  dir=LTR style='font-family:Arial;mso-bidi-font-family:David'><!--[if gte vml 1]><v:shape
+   id="_x0000_i1026" type="#_x0000_t75" style='width:217.5pt;height:117pt'>
+   <v:imagedata src="RS232.files/image003.jpg" o:title="מעגל%20כניסה"/>
+  </v:shape><![endif]--><![if !vml]><img border=0 width=290 height=156
+  src="RS232.files/image003.jpg" v:shapes="_x0000_i1026"><![endif]><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+auto;mso-outline-level:3'><sub><span lang=HE style='font-family:David;
+mso-ascii-font-family:Arial;mso-hansi-font-family:Arial'><a
+href="The%20MSComm%20Control.htm" target=מסגרת2><span lang=EN-US dir=LTR
+style='font-family:Arial;mso-bidi-font-family:David;vertical-align:baseline'>D</span><span
+lang=EN-US dir=LTR style='font-family:Arial;mso-bidi-font-family:David'>LL</span><span
+lang=EN-US dir=LTR style='font-family:Arial;mso-bidi-font-family:David;
+vertical-align:baseline'> </span><span dir=RTL></span><span style='vertical-align:
+baseline'><span dir=RTL></span><span style='mso-spacerun:yes'> </span>(</span><span
+lang=EN-US dir=LTR style='font-family:Arial;vertical-align:baseline'>MSComm
+Control</span><b><span lang=EN-US dir=LTR style='font-size:13.5pt;font-family:
+Arial;vertical-align:baseline'> </span></b><span dir=RTL></span><b><span
+style='font-size:13.5pt;font-family:"Times New Roman";vertical-align:baseline'><span
+dir=RTL></span>) </span></b><span style='vertical-align:baseline'>לפניה ליציאה הטורית
+באמצעות שפת ויז'ואל בייסיק</span></a></span></sub><span lang=HE
+style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'>.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+auto;mso-outline-level:3'><span lang=HE style='font-family:David;mso-ascii-font-family:
+Arial;mso-hansi-font-family:Arial'>תרגיל<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;margin-right:36.0pt;
+mso-margin-bottom-alt:auto;text-indent:-18.0pt;mso-outline-level:3;mso-list:
+l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span lang=HE
+style='font-family:David;mso-ascii-font-family:Arial;mso-fareast-font-family:
+David;mso-hansi-font-family:Arial'><span style='mso-list:Ignore'>א.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+dir=RTL><span lang=HE style='font-family:David;mso-ascii-font-family:Arial;
+mso-hansi-font-family:Arial'>קראו את החומר על היציאה הטורית באתר </span></span><span
+lang=HE style='font-family:David'><a href="http://galium.co.il/vbe/"><span
+lang=EN-US dir=LTR style='font-family:"Times New Roman";mso-bidi-font-family:
+David'>http://galium.co.il/vbe</span></a></span><span lang=HE style='font-family:
+David;mso-ascii-font-family:Arial;mso-hansi-font-family:Arial'><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;margin-right:36.0pt;
+mso-margin-bottom-alt:auto;text-indent:-18.0pt;mso-outline-level:3;mso-list:
+l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span lang=HE
+style='font-family:David;mso-ascii-font-family:Arial;mso-fareast-font-family:
+David;mso-hansi-font-family:Arial'><span style='mso-list:Ignore'>ב.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
+dir=RTL><span lang=HE style='font-family:David;mso-ascii-font-family:Arial;
+mso-hansi-font-family:Arial'>תכננו מתאם אלקטרוני (בדומה למתאם יציאת המדפסת)
+שיעבוד בהתאם לפרמטרים של היציאה הטורית ויאפשר למתג עומסים חשמליים.<o:p></o:p></span></span></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;margin-right:36.0pt;
+mso-margin-bottom-alt:auto;text-indent:-18.0pt;mso-outline-level:3;mso-list:
+l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span lang=HE
+style='font-family:David;mso-ascii-font-family:Arial;mso-fareast-font-family:
+David;mso-hansi-font-family:Arial'><span style='mso-list:Ignore'>ג.<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><![endif]><span dir=RTL><span lang=HE style='font-family:
+David;mso-ascii-font-family:Arial;mso-hansi-font-family:Arial'>צרפו את החישובים
+השונים שבהם השתמשתם על מנת לבחור את הרכיבים השונים במעגל והסבירו את תפקידו של
+כל רכיב.</span></span><span dir=LTR style='font-family:Arial;mso-bidi-font-family:
+David'><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+auto;mso-outline-level:3'><u><span lang=HE style='font-family:David;mso-ascii-font-family:
+Arial;mso-hansi-font-family:Arial'><o:p><span style='text-decoration:none'>&nbsp;</span></o:p></span></u></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+auto;mso-outline-level:3'><u><span lang=HE style='font-family:David;mso-ascii-font-family:
+Arial;mso-hansi-font-family:Arial'><o:p><span style='text-decoration:none'>&nbsp;</span></o:p></span></u></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+auto;mso-outline-level:3'><u><span lang=HE style='font-family:David;mso-ascii-font-family:
+Arial;mso-hansi-font-family:Arial'><o:p><span style='text-decoration:none'>&nbsp;</span></o:p></span></u></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+auto;mso-outline-level:3'><u><span lang=HE style='font-family:David;mso-ascii-font-family:
+Arial;mso-hansi-font-family:Arial'>הפיתרון</span></u><u><span dir=LTR
+style='font-family:Arial;mso-bidi-font-family:David'><o:p></o:p></span></u></p>
+
+<p class=MsoNormal dir=RTL style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+auto;mso-outline-level:3'><span dir=LTR style='font-family:Arial;mso-bidi-font-family:
+David'><!--[if gte vml 1]><v:shape id="_x0000_i1027" type="#_x0000_t75"
+ style='width:270pt;height:4in'>
+ <v:imagedata src="RS232.files/image004.gif" o:title="שרטוט%20מעגל%20IO"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=360 height=384
+src="RS232.files/image004.gif" v:shapes="_x0000_i1027"><![endif]></span><u><span
+lang=HE style='font-family:David;mso-ascii-font-family:Arial;mso-hansi-font-family:
+Arial'><o:p></o:p></span></u></p>
+
+</div>
+
+</body>
+
+</html>

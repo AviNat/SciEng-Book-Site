@@ -1,0 +1,437 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1255">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 10">
+<meta name=Originator content="Microsoft Word 10">
+<link rel=File-List href="Capacity_filelist.xml">
+<link rel=Edit-Time-Data href="Capacity_editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title> תכונת הקבל</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>reuven</o:Author>
+  <o:Template>Normal</o:Template>
+  <o:LastAuthor>reuven</o:LastAuthor>
+  <o:Revision>14</o:Revision>
+  <o:TotalTime>226</o:TotalTime>
+  <o:Created>2007-01-22T02:06:00Z</o:Created>
+  <o:LastSaved>2007-01-23T07:09:00Z</o:LastSaved>
+  <o:Pages>1</o:Pages>
+  <o:Words>179</o:Words>
+  <o:Characters>899</o:Characters>
+  <o:Company> </o:Company>
+  <o:Lines>7</o:Lines>
+  <o:Paragraphs>2</o:Paragraphs>
+  <o:CharactersWithSpaces>1076</o:CharactersWithSpaces>
+  <o:Version>10.2625</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:DoNotOrganizeInFolder/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:Zoom>0</w:Zoom>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SnapToGridInCell/>
+   <w:ApplyBreakingRules/>
+   <w:WrapTextWithPunct/>
+   <w:UseAsianBreakRules/>
+   <w:UseFELayout/>
+  </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+ </w:WordDocument>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:SimSun;
+	panose-1:2 1 6 0 3 1 1 1 1 1;
+	mso-font-alt:\5B8B\4F53;
+	mso-font-charset:134;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:3 135135232 16 0 262145 0;}
+@font-face
+	{font-family:"\@SimSun";
+	panose-1:2 1 6 0 3 1 1 1 1 1;
+	mso-font-charset:134;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:3 135135232 16 0 262145 0;}
+@font-face
+	{font-family:David;
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:177;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:6145 0 0 0 32 0;}
+@font-face
+	{font-family:Miriam;
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:177;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:6145 0 0 0 32 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	direction:rtl;
+	unicode-bidi:embed;
+	font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:Miriam;
+	mso-fareast-language:HE;
+	mso-no-proof:yes;}
+h6
+	{mso-style-next:רגיל;
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	mso-pagination:widow-orphan;
+	page-break-after:avoid;
+	mso-outline-level:6;
+	direction:rtl;
+	unicode-bidi:embed;
+	font-size:10.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Times New Roman";
+	mso-bidi-font-family:David;
+	mso-fareast-language:HE;
+	mso-no-proof:yes;}
+p.MsoHeading7, li.MsoHeading7, div.MsoHeading7
+	{mso-style-next:רגיל;
+	margin-top:12.0pt;
+	margin-right:0cm;
+	margin-bottom:3.0pt;
+	margin-left:0cm;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	mso-outline-level:7;
+	direction:rtl;
+	unicode-bidi:embed;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-language:HE;
+	mso-no-proof:yes;}
+@page Section1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 90.0pt 72.0pt 90.0pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;
+	mso-gutter-direction:rtl;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:829443876;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-916835956 67698703 67698713 67698715 67698703 67698713 67698715 67698703 67698713 67698715;}
+@list l0:level1
+	{mso-level-tab-stop:36.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level2
+	{mso-level-tab-stop:72.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level3
+	{mso-level-tab-stop:108.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level4
+	{mso-level-tab-stop:144.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level5
+	{mso-level-tab-stop:180.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level6
+	{mso-level-tab-stop:216.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level7
+	{mso-level-tab-stop:252.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level8
+	{mso-level-tab-stop:288.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level9
+	{mso-level-tab-stop:324.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1
+	{mso-list-id:1985114539;
+	mso-list-template-ids:-1882922504;}
+ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"טבלה רגילה";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1029"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=EN-US style='tab-interval:36.0pt'>
+
+<div class=Section1 dir=RTL>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><b><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'>קיבול</span></b><b><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'><o:p></o:p></span></b></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span dir=RTL></span><span lang=HE style='font-size:12.0pt;
+line-height:150%;font-family:David'><span dir=RTL></span><span
+style='mso-spacerun:yes'> </span>היכולת של רכיב חשמלי לאגור מטענים חשמליים, כאשר
+מחברים רכיב כזה אל מקור מתח חשמלי הוא יטען לאחר זמן אל רמת המתח אליו הוא חובר.</span><span
+dir=LTR style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'>קבול הרכיב נקבע ברמת המתח אליו הוא מחובר ובכמות המטען החשמלי
+שהוא מסוגל לטעון.</span><span dir=LTR style='font-size:12.0pt;line-height:150%;
+mso-bidi-font-family:David'><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span dir=LTR style='font-size:14.0pt;line-height:150%;
+mso-bidi-font-family:David'>q</span><span dir=RTL></span><span lang=HE
+style='font-size:12.0pt;line-height:150%;font-family:David'><span dir=RTL></span>
+= מטען חשמלי, יחידות קולון (</span><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'>C </span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span><span style='mso-spacerun:yes'> </span>)<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span dir=LTR style='font-size:12.0pt;line-height:150%;
+mso-bidi-font-family:David'>V</span><span dir=RTL></span><span lang=HE
+style='font-size:12.0pt;line-height:150%;font-family:David'><span dir=RTL></span>
+= מתח חשמלי, יחידות וולט ( </span><span dir=LTR style='font-size:14.0pt;
+line-height:150%;mso-bidi-font-family:David'>v</span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span> ) <o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span dir=LTR style='font-size:12.0pt;line-height:150%;
+mso-bidi-font-family:David'><!--[if gte vml 1]><v:shapetype id="_x0000_t75"
+ coordsize="21600,21600" o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe"
+ filled="f" stroked="f">
+ <v:stroke joinstyle="miter"/>
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+  <v:f eqn="sum @0 1 0"/>
+  <v:f eqn="sum 0 0 @1"/>
+  <v:f eqn="prod @2 1 2"/>
+  <v:f eqn="prod @3 21600 pixelWidth"/>
+  <v:f eqn="prod @3 21600 pixelHeight"/>
+  <v:f eqn="sum @0 0 1"/>
+  <v:f eqn="prod @6 1 2"/>
+  <v:f eqn="prod @7 21600 pixelWidth"/>
+  <v:f eqn="sum @8 21600 0"/>
+  <v:f eqn="prod @7 21600 pixelHeight"/>
+  <v:f eqn="sum @10 21600 0"/>
+ </v:formulas>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+ <o:lock v:ext="edit" aspectratio="t"/>
+</v:shapetype><v:shape id="_x0000_i1025" type="#_x0000_t75" style='width:196.5pt;
+ height:156.75pt'>
+ <v:imagedata src="Capacity_image003.png" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=262 height=209
+src="Capacity_image004.jpg" v:shapes="_x0000_i1025"><![endif]></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'>מהאופיין ניתן לראות שהקבול הוא היחס (השיפוע) בין המטען למתח
+והוא תמיד יחס ישר:<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><span style='mso-spacerun:yes'>   </span></span><span
+dir=LTR style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'><!--[if gte vml 1]><v:shape
+ id="_x0000_i1026" type="#_x0000_t75" style='width:50.25pt;height:28.5pt'>
+ <v:imagedata src="Capacity_image001.png" o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=67 height=38
+src="Capacity_image006.jpg" v:shapes="_x0000_i1026"><![endif]></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span dir=LTR style='font-size:12.0pt;line-height:150%;
+mso-bidi-font-family:David'>C</span><span dir=RTL></span><span
+style='font-size:12.0pt;line-height:150%;font-family:David'><span dir=RTL></span>
+<span lang=HE>= קיבול, יחידות<span style='mso-spacerun:yes'>  </span>וולט/קולון
+= פרד, מסמנים באות( </span></span><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'>F</span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span> ) וזו למעשה היחידה שנהוג לסמן בה קבל באלקטרוניקה.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'>חשוב להדגיש שאם המטען על פני הקבל משתנה, המתח על פניו ישתנה
+כיוון שתכונת הקיבול ( </span><span dir=LTR style='font-size:12.0pt;line-height:
+150%;mso-bidi-font-family:David'>C</span><span dir=RTL></span><span lang=HE
+style='font-size:12.0pt;line-height:150%;font-family:David'><span dir=RTL></span>
+) היא קבועה ולא ניתנת לשינוי כאשר מדובר באותו קבל.<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><span style='mso-spacerun:yes'>  </span><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><u><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'>בקבל לוחות תכונת הקיבול נקבעת לפי הגורמים הבאים:<o:p></o:p></span></u></p>
+
+<ol style='margin-top:0cm' start=1 type=1>
+ <li class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+     line-height:150%;mso-list:l0 level1 lfo3;tab-stops:list 36.0pt'><span
+     lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'>ככל
+     ששטח הלוחות גדול יותר הקבול גדול יותר.<o:p></o:p></span></li>
+ <li class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+     line-height:150%;mso-list:l0 level1 lfo3;tab-stops:list 36.0pt'><span
+     lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'>ככל
+     שהמרחק בין הלוחות גדול יותר הקבול קטן יותר.<o:p></o:p></span></li>
+ <li class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+     line-height:150%;mso-list:l0 level1 lfo3;tab-stops:list 36.0pt'><span
+     lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'>תלוי
+     בסוג החומר המבודד.<o:p></o:p></span></li>
+</ol>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><span style='mso-spacerun:yes'>    </span><o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span dir=LTR></span><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'><span dir=LTR></span><span
+style='mso-spacerun:yes'>       </span></span><b><span lang=HE
+style='font-size:12.0pt;line-height:150%;font-family:David'>יחידת הקיבול<o:p></o:p></span></b></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><span style='mso-spacerun:yes'>            </span>יחידת הקיבול
+היא &quot; פארד &quot; , </span><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'>FARAD</span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span> ,ובקיצור </span><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'>F</span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span> .<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-align:justify;text-justify:inter-ideograph;
+line-height:150%'><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><span style='mso-spacerun:yes'>      </span>היחידה &quot;פרד&quot;
+היא יחידה מאוד גדולה ובמציאות אין קיימים קבלים בעלי קיבול כה גדול ,<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='line-height:150%'><span lang=HE
+style='font-size:12.0pt;line-height:150%;font-family:David'><span
+style='mso-spacerun:yes'>      </span>לכן נוהגים להשתמש ביחידות קטנות:<o:p></o:p></span></p>
+
+<p class=MsoNormal dir=RTL style='text-indent:6.0pt;line-height:150%'><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'>מיקרופרד<span
+style='mso-spacerun:yes'>      </span></span><span dir=LTR style='font-size:
+12.0pt;line-height:150%;font-family:Symbol;mso-ascii-font-family:"Times New Roman";
+mso-hansi-font-family:"Times New Roman";mso-bidi-font-family:David;mso-char-type:
+symbol;mso-symbol-font-family:Symbol'><span style='mso-char-type:symbol;
+mso-symbol-font-family:Symbol'>m</span></span><span dir=LTR style='font-size:
+12.0pt;line-height:150%;mso-bidi-font-family:David'>F</span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span><span style='mso-spacerun:yes'>  </span>= </span><span dir=LTR></span><span
+dir=LTR style='font-size:12.0pt;line-height:150%;font-family:Arial;mso-fareast-font-family:
+SimSun;color:black;mso-fareast-language:ZH-CN;mso-no-proof:no'><span dir=LTR></span>10<sup>-6</sup></span><span
+dir=LTR style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'>F</span><span
+dir=RTL></span><span lang=HE style='font-size:12.0pt;line-height:150%;
+font-family:David'><span dir=RTL></span> , ננופרד<span
+style='mso-spacerun:yes'>   </span></span><span dir=LTR style='font-size:12.0pt;
+line-height:150%;mso-bidi-font-family:David'>nF</span><span dir=RTL></span><span
+lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+dir=RTL></span> =</span><span dir=LTR></span><span dir=LTR style='font-size:
+12.0pt;line-height:150%;mso-bidi-font-family:David'><span dir=LTR></span><span
+style='mso-spacerun:yes'>  </span></span><span dir=LTR style='font-size:12.0pt;
+line-height:150%;font-family:Arial;mso-fareast-font-family:SimSun;color:black;
+mso-fareast-language:ZH-CN;mso-no-proof:no'>10<sup>-9</sup></span><span
+dir=LTR style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'>F<span
+style='mso-spacerun:yes'>  </span></span><span dir=RTL></span><span lang=HE
+style='font-size:12.0pt;line-height:150%;font-family:David'><span dir=RTL></span>,
+</span><!--[if gte vml 1]><o:wrapblock><v:shape id="_x0000_s1027" type="#_x0000_t75"
+  style='position:absolute;left:0;text-align:left;margin-left:0;margin-top:.05pt;
+  width:9pt;height:17pt;z-index:1;mso-position-horizontal-relative:text;
+  mso-position-vertical-relative:text' o:allowincell="f">
+  <v:imagedata src="Capacity_image005.wmz" o:title=""/>
+  <w:wrap type="topAndBottom"/>
+ </v:shape><![endif]--><![if !vml]><img width=12 height=23
+ src="Capacity_image002.gif" v:shapes="_x0000_s1027"><![endif]><!--[if gte vml 1]></o:wrapblock><![endif]--><br
+style='mso-ignore:vglayout' clear=ALL>
+<span lang=HE style='font-size:12.0pt;line-height:150%;font-family:David'><span
+style='mso-spacerun:yes'>  </span>פיקופרד </span><span dir=LTR></span><span
+dir=LTR style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'><span
+dir=LTR></span><span style='mso-spacerun:yes'>          </span></span><span
+dir=LTR style='font-size:12.0pt;line-height:150%;font-family:Arial;mso-fareast-font-family:
+SimSun;color:black;mso-fareast-language:ZH-CN;mso-no-proof:no'>10<sup>-</sup></span><sup><span
+dir=LTR style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'>12</span></sup><span
+dir=LTR style='font-size:12.0pt;line-height:150%;mso-bidi-font-family:David'>F<span
+style='mso-spacerun:yes'>  </span>= pF<span style='mso-spacerun:yes'>   </span><span
+style='mso-spacerun:yes'>    </span></span><span dir=RTL></span><span
+style='font-size:12.0pt;line-height:150%;font-family:David'><span dir=RTL></span><span
+style='mso-spacerun:yes'> </span><span lang=HE><o:p></o:p></span></span></p>
+
+</div>
+
+</body>
+
+</html>

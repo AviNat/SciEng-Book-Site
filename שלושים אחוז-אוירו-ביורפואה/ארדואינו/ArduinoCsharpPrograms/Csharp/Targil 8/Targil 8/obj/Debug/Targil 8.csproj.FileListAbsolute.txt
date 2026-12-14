@@ -1,0 +1,20 @@
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\bin\Debug\Targil 8.exe.config
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\bin\Debug\Targil 8.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\bin\Debug\Targil 8.pdb
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.csprojAssemblyReference.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil_8.frmBlinking.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil_8.Properties.Resources.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.csproj.GenerateResource.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.csproj.CoreCompileInputs.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.pdb
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\bin\Debug\Targil 8.exe.config
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\bin\Debug\Targil 8.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\bin\Debug\Targil 8.pdb
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.csprojAssemblyReference.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil_8.frmBlinking.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil_8.Properties.Resources.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.csproj.GenerateResource.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.csproj.CoreCompileInputs.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\Targil 8\Targil 8\obj\Debug\Targil 8.pdb

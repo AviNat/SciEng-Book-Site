@@ -1,0 +1,10 @@
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\obj\Debug\שליטה בפין 13.csprojAssemblyReference.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\obj\Debug\שליטה_בפין_13.frmControlPin13.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\obj\Debug\שליטה_בפין_13.Properties.Resources.resources
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\obj\Debug\שליטה בפין 13.csproj.GenerateResource.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\obj\Debug\שליטה בפין 13.csproj.CoreCompileInputs.cache
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\bin\Debug\שליטה בפין 13.exe.config
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\bin\Debug\שליטה בפין 13.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\bin\Debug\שליטה בפין 13.pdb
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\obj\Debug\שליטה בפין 13.exe
+C:\בתי ספר\חומר הלימוד כספר\שלושים אחוז-אוירו-ביורפואה\ארדואינו\ArduinoCsharpPrograms\Csharp\שליטה בפין 13\שליטה בפין 13\obj\Debug\שליטה בפין 13.pdb

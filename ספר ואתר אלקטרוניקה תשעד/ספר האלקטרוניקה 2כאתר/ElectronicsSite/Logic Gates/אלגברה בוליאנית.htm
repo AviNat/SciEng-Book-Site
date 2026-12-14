@@ -1,0 +1,672 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0066)http://www2.eitan.ac.il/CpuBrain/lectures/lecture3/subLecture1.asp -->
+<!--File Name: lecture3_subLecture1.asp
+ Authors:  
+  Dvir Nataly  035907120 
+  Ravitz-Alchasov Adi 034129981 
+ This is the 1st chapter in the 3rd lecture --><HTML><HEAD><TITLE>אלגברה בוליאנית</TITLE>
+<META http-equiv=Content-Type content="text/HTML; charset=windows-1255">
+<META content=תבנית name=description><!-- definition of variables--><!-- calling the top template of the page --><!--File Name: topTemplate.txt
+ Authors: 
+  Dvir Nataly  035907120
+  Ravitz-Alchasov Adi 034129981
+ This file holds the definitions of all the top of the page in our site --><!--Linking to the css file holding the style definitions --><LINK 
+href="אלגברה בוליאנית_files/style.css" type=TEXT/CSS rel=STYLESHEET><!--Script responsible for hierarchichal menu		-->
+<SCRIPT language=javascript>
+<!--
+   lastImgNum = 0;
+   lastImgSrc1 = '/CpuBrain/images/sidebar/yetsug1.gif';
+
+   function overImg(imgNum,imgSrc)  
+   {
+      document.images[imgNum].src = imgSrc;	
+   }
+ 
+   function overBigImg(layer,imgNum,imgSrc)  
+   {
+      var bool = 0;
+      if (layer.style.display == "") bool = 1;
+      if (bool !=1) 
+      {
+	document.images[imgNum].src = imgSrc;
+      }
+   }
+
+   function show(layer,imgNum,imgSrc1,imgSrc2)
+   {
+      var  bool = 0;    
+      if (layer.style.display == "") bool = 1;
+      layer.style.display="none";
+      if (bool!=1) 
+      {
+         overImg(31 + lastImgNum,lastImgSrc1);
+         overImg(31 + imgNum,imgSrc2);
+         layer.style.display = "";
+      }
+      else
+      { 
+         overImg(31 + imgNum,imgSrc1);
+      }
+      lastImgNum = imgNum ;
+      lastImgSrc1 = imgSrc1   ;
+      hide(layer);
+   }
+
+   function hide(layer)
+   {
+      for(var i=1;i<11;i++)
+      {
+         var currLayer=("l"+i);
+         if(eval(currLayer)!=layer) 
+         {
+            eval(currLayer).style.display="none";
+         }
+       }
+   }
+
+   //returns the document element with the given name
+   function GetElement(name)
+   {
+      if (document.all)
+         return document.all[name];
+      else if (document.getElementById)
+	 return document.getElementById(name);
+      else
+	 return null; 
+   }
+
+   function ShowPitaron(name, show)
+   {
+      var elem = GetElement(name);
+      if (!elem) return; //element not found
+      if (show==1)       //show
+	 elem.style.display = '';
+      else               //hide
+         elem.style.display = 'none';
+   }
+
+//-->
+</SCRIPT>
+
+<META content="MSHTML 6.00.2900.2963" name=GENERATOR></HEAD>
+<BODY bgColor=#cccccc leftMargin=20 topMargin=0 rightMargin=20 top VALIGN="=" 
+marginWidth="40" marginHeight="0" ALIGN="center">
+<TABLE height="100%" cellSpacing=0 cellPadding=0 width="100%" border=0 
+VALIGN="top">
+  <TBODY>
+  <TR vAlign=top height="100%">
+    <TD vAlign=top width="8%" height="100%"></TD>
+    <TD vAlign=top align=middle width=750 height="100%"><!-- Begining of the table defining the page -->
+      <DIV align=right>
+      <TABLE height="100%" cellSpacing=0 cellPadding=0 align=center 
+      background="אלגברה בוליאנית_files/bg.gif" border=0 vALIGN="top">
+        <TBODY>
+        <TR>
+          <TD align=left><!-- logo and bar -->
+            <TABLE cellSpacing=0 cellPadding=0>
+              <TBODY>
+              <TR>
+                <TD colSpan=2><IMG hspace=0 
+                  src="אלגברה בוליאנית_files/cpu-logo3.gif" align=left 
+                  border=0></A> <A 
+                  href="http://www2.eitan.ac.il/CpuBrain/map_site.asp"><IMG 
+                  hspace=0 src="אלגברה בוליאנית_files/bg_topbar_mapa.gif" 
+                  align=left border=0></A> <A 
+                  onclick="window.open('/CpuBrain/odot.asp','odot','toolbar=no, menubar=no,&#9;scrollbars=no, resizable=no,location=no, directories=no, height=200,width = 500,  status=yes')" 
+                  href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture3/subLecture1.asp#"><IMG 
+                  hspace=0 src="אלגברה בוליאנית_files/bg_topbar_odot.gif" 
+                  align=left border=0></A> <A 
+                  href="http://www2.eitan.ac.il/CpuBrain/hadgamot.asp"><IMG 
+                  hspace=0 src="אלגברה בוליאנית_files/bg_topbar_hadgamot.gif" 
+                  align=left border=0></A> <A 
+                  href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture1/subLecture1.asp"><IMG 
+                  hspace=0 src="אלגברה בוליאנית_files/bg_topbar_hartsaot.gif" 
+                  align=left border=0></A> <A 
+                  href="http://www2.eitan.ac.il/CpuBrain/homePage.asp"><IMG 
+                  hspace=0 src="אלגברה בוליאנית_files/bg_topbar_rashy.gif" 
+                  align=left border=0></A> <!-- logo and bar --><IMG hspace=0 
+                  src="אלגברה בוליאנית_files/bg_topbar_3.gif" align=left 
+                  border=0></A> </TD></TR>
+              <TR>
+                <TD class=content vAlign=top>
+                  <TABLE cellSpacing=0 cellPadding=0><!-- main part - text -->
+                    <TBODY>
+                    <TR>
+                      <TD><IMG src="אלגברה בוליאנית_files/big_space.gif" 
+                        border=0></A> </TD>
+                      <TD><IMG hspace=0 
+                        src="אלגברה בוליאנית_files/Sh1_big.gif" align=left 
+                        border=0></A> </TD>
+                      <TD><IMG src="אלגברה בוליאנית_files/small_space.gif" 
+                        border=0></A> </TD></TR>
+                    <TR>
+                      <TD><IMG src="אלגברה בוליאנית_files/big_space.gif" 
+                        border=0></A> </TD>
+                      <TD dir=rtl><!-- Begining of TEXT --><A 
+                        style="FONT-SIZE: 12px; TEXT-DECORATION: none" 
+                        href="http://www2.eitan.ac.il/CpuBrain/homePage.asp">ראשי 
+                        </A><IMG src="אלגברה בוליאנית_files/arrow.gif" 
+                        border=0></A> <A 
+                        style="FONT-SIZE: 12px; TEXT-DECORATION: none" 
+                        href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture1/subLecture1.asp">אלגברה 
+                        בוליאנית </A><IMG src="אלגברה בוליאנית_files/arrow.gif" 
+                        border=0></A> <FONT size=-2>שיעור 1 </FONT><ANAME 
+="top"><!-- TEXT --><BR><BR>
+                        <H2>מפונקציות לוגיות למעגלים לוגיים</H2><BR>לצורך בניית 
+                        מחשב, אנו צריכים לדעת להמיר ביטוי לוגי לרכיב אלקטרוני, 
+                        כלומר, להמיר את הספרות הבינאריות והפעולות הבינאריות 
+                        למונחים ורכיבים לוגיים. כך נוכל לבנות לפונקציה בולאנית 
+                        את המעגל הלוגי המתאים לה.<BR><BR>ציינו כבר כי קיימת 
+                        ההתאמה בין הערכים הבינאריים 1/0 - למשמעות הלוגית 
+                        true/false - למונחים "כבוי"/"דולק". הכוונה היא כי במעגל 
+                        שנבנה, למשל, אם הפלט יהיה אות דולק, נדע שפלט הפונקציה 
+                        שהמעגל הזה מייצג הוא 1. <BR><BR>בהתאמה, לכל פונקציה 
+                        לוגית קיים שער (gate). להלן תרשים של השערים הלוגיים 
+                        הספרתיים המתאימים לפונקציות השונות:<BR><BR>
+                        <TABLE class=table cellSpacing=0 cellPadding=7 
+                          border=1><TBODY>
+                          <TR>
+                            <TD>AND</TD>
+                            <TD><IMG src="אלגברה בוליאנית_files/and.gif"></A> 
+                            </TD></TR>
+                          <TR>
+                            <TD>OR</TD>
+                            <TD><IMG src="אלגברה בוליאנית_files/or.gif"></A> 
+                            </TD></TR>
+                          <TR>
+                            <TD>NOT</TD>
+                            <TD><IMG src="אלגברה בוליאנית_files/not.gif"></A> 
+                            </TD></TR>
+                          <TR>
+                            <TD>NAND</TD>
+                            <TD><IMG src="אלגברה בוליאנית_files/nand.gif"></A> 
+                            </TD></TR>
+                          <TR>
+                            <TD>NOR</TD>
+                            <TD><IMG src="אלגברה בוליאנית_files/nor.gif"></A> 
+                            </TD></TR>
+                          <TR>
+                            <TD>XOR</TD>
+                            <TD><IMG src="אלגברה בוליאנית_files/xor.gif"></A> 
+                            </TD></TR>
+                          <TR>
+                            <TD>XNOR</TD>
+                            <TD><IMG src="אלגברה בוליאנית_files/xnor.gif"></A> 
+                            </TD></TR></TR></TBODY></TABLE><BR>
+                        <H3>המעבר מפונקציה בולאנית למעגל לוגי - המחשה 
+                        </H3><BR>כפי שראינו , נוכל ע"י צירוף שערים לבטא מהפעולות 
+                        הבסיסיות פעולות מעט יותר מסובכות, כמו ה-NAND בטבלה לעיל. 
+                        כעת נראה כיצד להציג פונקציה בולאנית כלשהיא ע"י מעגל 
+                        לוגי. ניקח למשל את הפונקציה הבאה: f(x,y,z) = `x`yz + yz 
+                        + xz. השרטוט עבורה יכיל שני שערי NOT, שלושה שערי AND, 
+                        ושני שערי OR.<BR><IMG 
+                        src="אלגברה בוליאנית_files/d2.gif"></A> <BR>
+                        <H3>הרחבת שערים</H3><BR>הרחבת שערים הכוונה היא ליצור 
+                        שערים עבור n משתנים. אפשר להרחיב שער כך שיהיה מרובה 
+                        כניסות, אם האופרטור הבינארי שהוא מייצג הינו חילופי 
+                        וקיבוצי. הפעולות AND, OR הינן בעלות שתי התכונות הללו. 
+                        מהחילופיות נובע כי לא משנה סדר הכנסת המשתנים לשער, 
+                        ומהקיבוציות נובע כי אין חשיבות לביצוע האופרטור במספר 
+                        שלבים שונים, או על כל המשתנים בבת אחת. <BR><BR>לדוגמא, 
+                        אנו רוצים להביע את החישוב ( (x1 +x2) + (x3 + x4) ) 
+                        באמצעות שער ה- OR. נוכל להיעזר בשלושה שערים לחישוב.... 
+                        <BR><IMG src="אלגברה בוליאנית_files/d3.gif"></A> <BR>או 
+                        שנוכל פשוט להביע את הביטוי באמצעות שער OR יחיד, המורחב 
+                        לארבע כניסות של משתנים שונים... <BR><IMG 
+                        src="אלגברה בוליאנית_files/d4.gif"></A> <BR>אנו ראים כי 
+                        שער מורחב מממש ברמה אחת את מה ששלושה שערים ממשים בשתי 
+                        רמות שונות. הכוונה לרמה זה כמו שרואים בשרטוט - פלט רכיב 
+                        אחד הוא קלט של רכיב שני. משמעות של רמה עבור המערכת היא 
+                        השהייה, כי הרכיב השני לא יכול לפעול בטרם הרכיב הראשון 
+                        מסיים את פעולתו. <BR>אם כן, שער מורחב עדיף על מספר שערים 
+                        קטנים הן מבחינת פשטות וזמן: פחות רכיבים במערכת תורמים 
+                        להבנתה, וזמן ההשהייה ברכיב אחד עמוס עדיף על מספר זמני 
+                        השהייה במספר רכיבים. היתרון הכלכלי של מערכת כזו אם כן 
+                        הוא מיידי. לכן אנו תמיד נשאף להרחיב שערים. ומה עם שאר 
+                        הפונקציות שלא מקיימות את שני התנאים (חילופיות 
+                        וקיבוציות)? <BR><BR>הפונקציות הבולאניות NAND, NOR הינן 
+                        חילופיות אך אינן קיבוציות. כלומר:<BR><BR>x nor y) nor z 
+                        = [`(x + y) + `z] = (x + y)`z = x`z + y`z) <BR>x nor (y 
+                        nor z) = `[x + `(y + z)] = `x(y + z) = `xy + `xz 
+                        <BR><BR><IMG src="אלגברה בוליאנית_files/d5.gif"></A> 
+                        <BR><BR>נפתור את הבעיה ע"י הגדרת שער ה- NOR (או NAND) 
+                        מרובה כניסות כשער OR (או AND) שלאחריו באה פעולת משלים. 
+                        אם כך נגדיר את שתי הפעולות - <BR><BR>(x nor y nor z = 
+                        `(x + y + z <BR>(x nand y nand z = `(xyz <BR><BR>באמצעות 
+                        שני השערים הבאים - <BR><BR><IMG 
+                        src="אלגברה בוליאנית_files/d6.gif"></A> <BR>
+                        <H4>דוגמא</H4><BR>האם ניתן להרחיב את שער פונקצית ה- 
+                        XOR?<BR>אם כן, צייר את השער המורחב. <BR>
+                        <H4>פתרון</H4><BR>פונקצית ה- XOR מקיימת את תכונות 
+                        החילופיות והקיבוציות, ולכן ניתן מיידית להרחיב את השער 
+                        ליותר משתי כניסות: <BR><BR><IMG 
+                        src="אלגברה בוליאנית_files/d7.gif"></A> <BR><BR><BR><!-- calling the bottom template of the page --><!--File Name: bottomLecture.txt
+ Authors: 
+  Dvir Nataly  035907120
+  Ravitz-Alchasov Adi 034129981
+ This file holds the definitions of the Bottom of all the lectures in our site --><!-- End of TEXT -->
+                        <CENTER><A 
+                        href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture3/subLecture1.asp#top"><IMG 
+                        src="אלגברה בוליאנית_files/Up.gif" align=middle 
+                        border=0></A> </CENTER><BR><A 
+                        href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture3/subLecture2.asp"><IMG 
+                        src="אלגברה בוליאנית_files/Next.gif" align=left 
+                        border=0></A> <A 
+                        href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture2/subLecture4.asp"><IMG 
+                        src="אלגברה בוליאנית_files/Prev.gif" align=right 
+                        border=0></A> </TD>
+                      <TD><IMG src="אלגברה בוליאנית_files/small_space.gif" 
+                        border=0></A> </TD></TR></TBODY></TABLE></TD>
+                <TD class=content dir=rtl vAlign=top align=middle 
+                background="אלגברה בוליאנית_files/bg_sidebar.gif"><!-- side menu --><!-- the hierarchiacal menu -->
+                  <TABLE dir=rtl 
+                  style="BORDER-RIGHT: 0px; BORDER-TOP: 0px; BORDER-LEFT: 0px; BORDER-BOTTOM: 0px" 
+                  cellSpacing=0 cellPadding=0 
+                  background="אלגברה בוליאנית_files/empty.gif" border=0>
+                    <TBODY>
+                    <TR>
+                      <TD><IMG src="אלגברה בוליאנית_files/h-nos-im.gif" 
+                        border=0></A> </TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l1,31  ,'/CpuBrain/images/sidebar/yetsug2.gif');" 
+                              onmouseout="overBigImg(l1,31,'/CpuBrain/images/sidebar/yetsug1.gif');" 
+                              href="javascript:show(l1,0,'/CpuBrain/images/sidebar/yetsug1.gif','/CpuBrain/images/sidebar/yetsug3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/yetsug1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l1 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 1 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 + 1,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture1/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 2 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 + 2,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture1/subLecture3.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l2,31 + 3  ,'/CpuBrain/images/sidebar/Algebra2.gif');" 
+                              onmouseout="overBigImg(l2,31 + 3,'/CpuBrain/images/sidebar/Algebra1.gif');" 
+                              href="javascript:show(l2,3,'/CpuBrain/images/sidebar/Algebra1.gif','/CpuBrain/images/sidebar/Algebra3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/Algebra1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l2 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 4 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 + 4,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture2/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 5 ,'/CpuBrain/images/sidebar/seur2_2.gif');" 
+                              onmouseout="overImg(31 + 5,'/CpuBrain/images/sidebar/seur2_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture2/subLecture2.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur2_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 6 ,'/CpuBrain/images/sidebar/seur3_2.gif');" 
+                              onmouseout="overImg(31 +6,'/CpuBrain/images/sidebar/seur3_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture2/subLecture3.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur3_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 7 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 + 7,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture2/subLecture4.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l3,31 + 8 ,'/CpuBrain/images/sidebar/milogika2.gif');" 
+                              onmouseout="overBigImg(l3,31 + 8,'/CpuBrain/images/sidebar/milogika1.gif');" 
+                              href="javascript:show(l3,8,'/CpuBrain/images/sidebar/milogika1.gif','/CpuBrain/images/sidebar/milogika3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/milogika1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l3 style="TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 9 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 + 9,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture3/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 10 ,'/CpuBrain/images/sidebar/seur2_2.gif');" 
+                              onmouseout="overImg(31 + 10,'/CpuBrain/images/sidebar/seur2_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture3/subLecture2.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur2_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 11 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 +11,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture3/subLecture3.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l4,31 + 12  ,'/CpuBrain/images/sidebar/maagalim_tserufim2.gif');" 
+                              onmouseout="overBigImg(l4,31 + 12,'/CpuBrain/images/sidebar/maagalim_tserufim1.gif');" 
+                              href="javascript:show(l4,12,%20'/CpuBrain/images/sidebar/maagalim_tserufim1.gif','/CpuBrain/images/sidebar/maagalim_tserufim3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/maagalim_tserufim1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l4 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 13 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 +13,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture4/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 14 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 +14,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture4/subLecture2.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l5,31 + 15 ,'/CpuBrain/images/sidebar/maagalim2.gif');" 
+                              onmouseout="overBigImg(l5,31 + 15,'/CpuBrain/images/sidebar/maagalim1.gif');" 
+                              href="javascript:show(l5,15,'/CpuBrain/images/sidebar/maagalim1.gif','/CpuBrain/images/sidebar/maagalim3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/maagalim1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l5 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 16 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 +16,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture5/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 17 ,'/CpuBrain/images/sidebar/seur2_2.gif');" 
+                              onmouseout="overImg(31 +17,'/CpuBrain/images/sidebar/seur2_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture5/subLecture2.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur2_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 18 ,'/CpuBrain/images/sidebar/seur3_2.gif');" 
+                              onmouseout="overImg(31 +18,'/CpuBrain/images/sidebar/seur3_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture5/subLecture3.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur3_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 19 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 +19,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture5/subLecture4.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l6,31+ 20,'/CpuBrain/images/sidebar/oger-mone2.gif');" 
+                              onmouseout="overBigImg(l6,31 + 20,'/CpuBrain/images/sidebar/oger-mone1.gif');" 
+                              href="javascript:show(l6,20,'/CpuBrain/images/sidebar/oger-mone1.gif','/CpuBrain/images/sidebar/oger3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/oger-mone1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l6 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 21 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 +21,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture6/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l7,31 + 22 ,'/CpuBrain/images/sidebar/mehona2.gif');" 
+                              onmouseout="overBigImg(l7,31 + 22,'/CpuBrain/images/sidebar/mehona1.gif');" 
+                              href="javascript:show(l7,22,'/CpuBrain/images/sidebar/mehona1.gif','/CpuBrain/images/sidebar/mehona3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/mehona1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l7 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A 
+                              onmouseover="overImg(31 + 23 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 + 23,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture7/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 24 ,'/CpuBrain/images/sidebar/seur2_2.gif');" 
+                              onmouseout="overImg(31 + 24,'/CpuBrain/images/sidebar/seur2_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture7/subLecture2.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur2_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 25 ,'/CpuBrain/images/sidebar/seur3_2.gif');" 
+                              onmouseout="overImg(31 + 25,'/CpuBrain/images/sidebar/seur3_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture7/subLecture3.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur3_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 26 ,'/CpuBrain/images/sidebar/seur4_2.gif');" 
+                              onmouseout="overImg(31 + 26,'/CpuBrain/images/sidebar/seur4_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture7/subLecture4.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur4_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 27 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 + 27,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture7/subLecture5.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l8,31 + 28  ,'/CpuBrain/images/sidebar/sing2.gif');" 
+                              onmouseout="overBigImg(l8,31  + 28,'/CpuBrain/images/sidebar/sing1.gif');" 
+                              href="javascript:show(l8,28,'/CpuBrain/images/sidebar/sing1.gif','/CpuBrain/images/sidebar/sing3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/sing1.gif" 
+                            border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l8 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 29 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 + 29,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture8/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 30 ,'/CpuBrain/images/sidebar/seur2_2.gif');" 
+                              onmouseout="overImg(31 + 30,'/CpuBrain/images/sidebar/seur2_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture8/subLecture2.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur2_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 31 ,'/CpuBrain/images/sidebar/seur3_2.gif');" 
+                              onmouseout="overImg(31 + 31,'/CpuBrain/images/sidebar/seur3_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture8/subLecture3.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur3_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 32 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 + 32,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture8/subLecture4.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l9,31 + 33 ,'/CpuBrain/images/sidebar/multi2.gif');" 
+                              onmouseout="overBigImg(l9,31 + 33,'/CpuBrain/images/sidebar/multi1.gif');" 
+                              href="javascript:show(l9,33,'/CpuBrain/images/sidebar/multi1.gif','/CpuBrain/images/sidebar/multi3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/multi1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l9 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 34 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 + 34,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture9/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 35,'/CpuBrain/images/sidebar/seur2_2.gif');" 
+                              onmouseout="overImg(31 + 35,'/CpuBrain/images/sidebar/seur2_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture9/subLecture2.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur2_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 36 ,'/CpuBrain/images/sidebar/seur3_2.gif');" 
+                              onmouseout="overImg(31 + 36,'/CpuBrain/images/sidebar/seur3_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture9/subLecture3.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur3_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 37 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 + 37,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture9/subLecture4.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A class=bb 
+                              onmouseover="overBigImg(l10,31 + 38 ,'/CpuBrain/images/sidebar/pipeline2.gif');" 
+                              onmouseout="overBigImg(l10,31 + 38,'/CpuBrain/images/sidebar/pipeline1.gif');" 
+                              href="javascript:show(l10,38,'/CpuBrain/images/sidebar/pipeline1.gif','/CpuBrain/images/sidebar/pipeline3.gif')"><IMG 
+                              src="אלגברה בוליאנית_files/pipeline1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE>
+                        <DIV id=l10 style="DISPLAY: none; TOP: 2px">
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 39 ,'/CpuBrain/images/sidebar/seur1_2.gif');" 
+                              onmouseout="overImg(31 + 39,'/CpuBrain/images/sidebar/seur1_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture10/subLecture1.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur1_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 40 ,'/CpuBrain/images/sidebar/seur2_2.gif');" 
+                              onmouseout="overImg(31 + 40,'/CpuBrain/images/sidebar/seur2_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture10/subLecture2.asp"><IMG 
+                              src="אלגברה בוליאנית_files/seur2_1.gif" 
+                              border=0></A></TD></TR>
+                          <TR>
+                            <TD><A class=menu 
+                              onmouseover="overImg(31 + 41 ,'/CpuBrain/images/sidebar/targil_2.gif');" 
+                              onmouseout="overImg(31 + 41,'/CpuBrain/images/sidebar/targil_1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture10/subLecture3.asp"><IMG 
+                              src="אלגברה בוליאנית_files/targil_1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></DIV></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A 
+                              onmouseover="overImg(31 +42 ,'/CpuBrain/images/sidebar/hadgamot2.gif');" 
+                              onmouseout="overImg(31 + 42,'/CpuBrain/images/sidebar/hadgamot1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/hadgamot.asp"><IMG 
+                              src="אלגברה בוליאנית_files/hadgamot1.gif" 
+                              border=0></A></TD></TR></TBODY></TABLE></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A 
+                              onmouseover="overImg(31 + 43,'/CpuBrain/images/sidebar/odot2.gif');" 
+                              onclick="window.open('/CpuBrain/odot.asp','odot','toolbar=no, menubar=no,&#9;scrollbars=no, resizable=no,location=no, directories=no, height=200,width = 500,  status=yes')" 
+                              onmouseout="overImg(31 + 43,'/CpuBrain/images/sidebar/odot1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/lectures/lecture3/subLecture1.asp#" 
+                              odot.asp? CpuBrain><IMG 
+                              src="אלגברה בוליאנית_files/odot1.gif" 
+                            border=0></A></TD></TR></TBODY></TABLE></TD></TR>
+                    <TR>
+                      <TD>
+                        <TABLE cellSpacing=0 cellPadding=0 border=0>
+                          <TBODY>
+                          <TR>
+                            <TD class=toc_gen><A 
+                              onmouseover="overImg(31 + 44,'/CpuBrain/images/sidebar/mapa2.gif');" 
+                              onmouseout="overImg(31 + 44,'/CpuBrain/images/sidebar/mapa1.gif');" 
+                              href="http://www2.eitan.ac.il/CpuBrain/map_site.asp"><IMG 
+                              src="אלגברה בוליאנית_files/mapa1.gif" 
+                            border=0></A></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE>
+            <DIV></DIV></TD>
+          <TD height="100%"></TD></TR></TBODY></TABLE>
+      <TABLE>
+        <TBODY></TBODY></DIV></TR></TBODY></TABLE></BODY></HTML>

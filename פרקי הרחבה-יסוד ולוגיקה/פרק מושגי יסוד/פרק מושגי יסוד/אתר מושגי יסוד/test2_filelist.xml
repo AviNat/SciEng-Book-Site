@@ -1,0 +1,13 @@
+<xml xmlns:o="urn:schemas-microsoft-com:office:office">
+ <o:MainFile HRef="test2.htm"/>
+ <o:File HRef="test2_themedata.thmx"/>
+ <o:File HRef="test2_colorschememapping.xml"/>
+ <o:File HRef="test2_image001.png"/>
+ <o:File HRef="test2_image002.jpg"/>
+ <o:File HRef="test2_image003.png"/>
+ <o:File HRef="test2_image004.jpg"/>
+ <o:File HRef="test2_image005.png"/>
+ <o:File HRef="test2_image006.jpg"/>
+ <o:File HRef="test2_oledata.mso"/>
+ <o:File HRef="test2_filelist.xml"/>
+</xml>

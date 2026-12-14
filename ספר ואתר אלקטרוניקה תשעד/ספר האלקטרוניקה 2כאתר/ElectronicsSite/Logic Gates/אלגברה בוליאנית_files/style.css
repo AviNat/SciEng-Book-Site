@@ -1,0 +1,36 @@
+UNKNOWN {
+	COLOR: black; TEXT-DECORATION: none
+}
+BODY {
+	FONT-SIZE: 12pt; COLOR: black; FONT-FAMILY: Arial
+}
+TD {
+	FONT-SIZE: 14px
+}
+H1 {
+	FONT-WEIGHT: 200; FONT-SIZE: 12pt; COLOR: black; TEXT-ALIGN: center
+}
+H2 {
+	FONT-WEIGHT: bold; FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: normal; FONT-STYLE: normal; TEXT-ALIGN: right; FONT-VARIANT: normal; TEXT-DECORATION: underline; ont-style: bold
+}
+H3 {
+	FONT-WEIGHT: normal; FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: normal; FONT-STYLE: normal; TEXT-ALIGN: right; FONT-VARIANT: normal; TEXT-DECORATION: underline
+}
+H4 {
+	FONT-WEIGHT: bold; FONT-SIZE: 12pt; COLOR: black; LINE-HEIGHT: normal; FONT-STYLE: normal; TEXT-ALIGN: right; FONT-VARIANT: normal; TEXT-DECORATION: underline
+}
+P {
+	TEXT-INDENT: 15%; TEXT-ALIGN: center
+}
+P.margins {
+	MARGIN-LEFT: 20%; MARGIN-RIGHT: 20%
+}
+H5 {
+	FONT-WEIGHT: normal; FONT-SIZE: 12pt; TEXT-DECORATION: underline
+}
+.table {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px; BACKGROUND-COLOR: snow
+}
+A:active {
+	COLOR: gray
+}
